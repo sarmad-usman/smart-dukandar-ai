@@ -1,0 +1,20 @@
+{
+ "suppliers.title": "سپلائرز",
+ "suppliers.sub": "سپلائرز کے بل اور ادائیگیاں",
+ "suppliers.addEntry": "اندراج شامل کریں",
+ "suppliers.totalOwed": "کل واجب الادا",
+ "suppliers.count": "سپلائرز",
+ "suppliers.empty": "ابھی کوئی سپلائر نہیں",
+ "suppliers.billed": "بل",
+ "suppliers.paid": "ادا",
+ "suppliers.owed": "ہمارے ذمے",
+ "suppliers.kind": "قسم",
+ "suppliers.bill": "بل موصول",
+ "suppliers.payment": "ادائیگی کی",
+ "suppliers.name": "سپلائر کا نام",
+ "suppliers.amount": "رقم",
+ "suppliers.note": "نوٹ",
+ "suppliers.saved": "اندراج محفوظ",
+ "suppliers.noHistory": "ابھی کوئی اندراج نہیں",
+ "suppliers.date": "تاریخ"
+}

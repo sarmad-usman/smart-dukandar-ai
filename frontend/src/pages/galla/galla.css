@@ -1,0 +1,8 @@
+.galla-hero { background: linear-gradient(135deg, var(--primary), #1f8a56); color: #fff; border: 0; box-shadow: var(--shadow-lg); }
+.galla-hero .big { font-family: var(--font-display); font-size: 40px; font-weight: 700; font-variant-numeric: tabular-nums; line-height: 1.1; }
+.galla-hero small { opacity: .85; }
+.galla-lines { display: flex; flex-direction: column; }
+.galla-lines > div { display: flex; justify-content: space-between; gap: 12px; padding: 12px 0; border-bottom: 1px solid var(--border); }
+.galla-lines > div:last-child { border-bottom: 0; font-weight: 700; }
+.galla-diff.ok { color: var(--primary); } .galla-diff.bad { color: var(--danger); }
+.setup-card { border: 2px dashed var(--primary); background: var(--primary-soft); }

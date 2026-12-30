@@ -1,0 +1,15 @@
+{
+ "stockvalue.title": "Stock value",
+ "stockvalue.hint": "Optional. Write down what your goods on the shelves are worth, whenever you like. Nothing asks you every day.",
+ "stockvalue.add": "Add my stock value",
+ "stockvalue.system": "From your item list (cost)",
+ "stockvalue.atPrice": "At selling price",
+ "stockvalue.mine": "Your last entry",
+ "stockvalue.sheetHint": "Your item list adds up to {v} at cost. Enter your own figure if you counted the shelves.",
+ "stockvalue.amount": "Value of goods in hand (Rs.)",
+ "stockvalue.note": "Note",
+ "stockvalue.save": "Save",
+ "stockvalue.saved": "Saved",
+ "stockvalue.bad": "Enter a number, 0 or more",
+ "stockvalue.history": "Earlier entries"
+}

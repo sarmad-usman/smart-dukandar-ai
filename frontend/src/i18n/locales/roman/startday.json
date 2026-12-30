@@ -1,0 +1,10 @@
+{
+ "startday.title": "Apna din shuru karein",
+ "startday.hintSuggested": "Aaj subah galle mein kitna cash hai? Kal ka closing cash {v} tha. Wohi lena ho to khali chor dein.",
+ "startday.hintFirst": "Shuru mein aapke paas kitna cash hai?",
+ "startday.amount": "Mojood cash (rupay)",
+ "startday.start": "Din shuru karein",
+ "startday.later": "Abhi nahi",
+ "startday.done": "Din shuru ho gaya",
+ "startday.bad": "0 ya us se zyada raqam likhein"
+}

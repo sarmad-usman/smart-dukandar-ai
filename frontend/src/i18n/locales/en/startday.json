@@ -1,0 +1,10 @@
+{
+ "startday.title": "Start your day",
+ "startday.hintSuggested": "Cash in your cash box this morning? Yesterday's closing was {v}. Leave it empty to use that.",
+ "startday.hintFirst": "How much cash do you have to start with? This first amount is saved as your starting cash.",
+ "startday.amount": "Cash in hand (Rs.)",
+ "startday.start": "Start day",
+ "startday.later": "Not now",
+ "startday.done": "Day started",
+ "startday.bad": "Enter a number, 0 or more"
+}

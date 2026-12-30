@@ -1,0 +1,15 @@
+{
+ "stockvalue.title": "اسٹاک کی مالیت",
+ "stockvalue.hint": "اختیاری۔ جب چاہیں لکھ دیں کہ شیلف پر موجود مال کی قیمت کتنی ہے۔ روزانہ کوئی سوال نہیں آئے گا۔",
+ "stockvalue.add": "میری اسٹاک مالیت لکھیں",
+ "stockvalue.system": "آپ کی آئٹم لسٹ سے (لاگت)",
+ "stockvalue.atPrice": "فروخت کی قیمت پر",
+ "stockvalue.mine": "آپ کی آخری اندراج",
+ "stockvalue.sheetHint": "آپ کی آئٹم لسٹ لاگت پر {v} بنتی ہے۔ اگر آپ نے شیلف گنے ہیں تو اپنی رقم لکھیں۔",
+ "stockvalue.amount": "موجود مال کی قیمت (روپے)",
+ "stockvalue.note": "نوٹ",
+ "stockvalue.save": "محفوظ کریں",
+ "stockvalue.saved": "محفوظ ہو گیا",
+ "stockvalue.bad": "0 یا اس سے زیادہ کوئی رقم لکھیں",
+ "stockvalue.history": "پچھلی اندراجات"
+}

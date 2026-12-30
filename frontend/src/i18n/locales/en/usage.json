@@ -1,0 +1,19 @@
+{
+ "usage.title": "Your usage this month",
+ "usage.ofLimit": "of {n} voice entries",
+ "usage.unlimited": "voice entries (no limit)",
+ "usage.resets": "Starts again from 0 on {d}",
+ "usage.voiceEntries": "Voice entries used",
+ "usage.calls": "AI requests",
+ "usage.tokens": "AI tokens",
+ "usage.inOut": "{i} in, {o} out",
+ "usage.speed": "Average speed",
+ "usage.failed": "Service errors",
+ "usage.failedNote": "not counted against you",
+ "usage.byDay": "Requests per day",
+ "usage.when": "When",
+ "usage.kind": "Type",
+ "usage.voice": "Voice",
+ "usage.typed": "Typed",
+ "usage.notCounted": "not counted"
+}

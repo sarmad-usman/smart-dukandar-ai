@@ -1,0 +1,21 @@
+{
+ "admin.title": "Admin",
+ "admin.sub": "Shops, plans and access",
+ "admin.newShop": "New shop",
+ "admin.planRequests": "Plan requests",
+ "admin.noRequests": "No pending requests",
+ "admin.approve": "Approve",
+ "admin.reject": "Reject",
+ "admin.approved": "Plan approved",
+ "admin.rejected": "Request rejected",
+ "admin.shops": "Shops",
+ "admin.noShops": "No shops yet",
+ "admin.shop": "Shop name",
+ "admin.loginId": "Login ID",
+ "admin.city": "City",
+ "admin.plan": "Plan",
+ "admin.voice": "Voice used",
+ "admin.active": "Active",
+ "admin.created": "Shop created",
+ "admin.tokens": "AI tokens (month)"
+}

@@ -1,0 +1,21 @@
+{
+ "admin.title": "ایڈمن",
+ "admin.sub": "دکانیں، پلان اور رسائی",
+ "admin.newShop": "نئی دکان",
+ "admin.planRequests": "پلان کی درخواستیں",
+ "admin.noRequests": "کوئی زیر التوا درخواست نہیں",
+ "admin.approve": "منظور",
+ "admin.reject": "مسترد",
+ "admin.approved": "پلان منظور",
+ "admin.rejected": "درخواست مسترد",
+ "admin.shops": "دکانیں",
+ "admin.noShops": "ابھی کوئی دکان نہیں",
+ "admin.shop": "دکان کا نام",
+ "admin.loginId": "لاگ ان آئی ڈی",
+ "admin.city": "شہر",
+ "admin.plan": "پلان",
+ "admin.voice": "وائس استعمال",
+ "admin.active": "فعال",
+ "admin.created": "دکان بن گئی",
+ "admin.tokens": "اے آئی ٹوکن (مہینہ)"
+}

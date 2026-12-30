@@ -1,0 +1,20 @@
+{
+ "suppliers.title": "Suppliers",
+ "suppliers.sub": "Bills and payments to suppliers",
+ "suppliers.addEntry": "Add entry",
+ "suppliers.totalOwed": "Total we owe",
+ "suppliers.count": "Suppliers",
+ "suppliers.empty": "No suppliers yet",
+ "suppliers.billed": "Billed",
+ "suppliers.paid": "Paid",
+ "suppliers.owed": "We owe",
+ "suppliers.kind": "Type",
+ "suppliers.bill": "Bill received",
+ "suppliers.payment": "Payment made",
+ "suppliers.name": "Supplier name",
+ "suppliers.amount": "Amount",
+ "suppliers.note": "Note",
+ "suppliers.saved": "Entry saved",
+ "suppliers.noHistory": "No entries yet",
+ "suppliers.date": "Date"
+}

@@ -1,0 +1,10 @@
+{
+ "startday.title": "اپنا دن شروع کریں",
+ "startday.hintSuggested": "آج صبح گلے میں کتنا کیش ہے؟ کل کا اختتامی کیش {v} تھا۔ وہی لینا ہو تو خالی چھوڑ دیں۔",
+ "startday.hintFirst": "شروع میں آپ کے پاس کتنا کیش ہے؟",
+ "startday.amount": "موجود کیش (روپے)",
+ "startday.start": "دن شروع کریں",
+ "startday.later": "ابھی نہیں",
+ "startday.done": "دن شروع ہو گیا",
+ "startday.bad": "0 یا اس سے زیادہ کوئی رقم لکھیں"
+}

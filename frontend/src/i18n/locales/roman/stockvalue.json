@@ -1,0 +1,15 @@
+{
+ "stockvalue.title": "Stock ki maliyat",
+ "stockvalue.hint": "Ikhtiyari. Jab chahein likh dein ke shelf par mojood maal ki qeemat kitni hai. Roz koi sawal nahi aayega.",
+ "stockvalue.add": "Meri stock maliyat likhein",
+ "stockvalue.system": "Aapki item list se (lagat)",
+ "stockvalue.atPrice": "Farokht ki qeemat par",
+ "stockvalue.mine": "Aapki aakhri entry",
+ "stockvalue.sheetHint": "Aapki item list lagat par {v} banti hai. Agar aapne shelf ginay hain to apni raqam likhein.",
+ "stockvalue.amount": "Mojood maal ki qeemat (rupay)",
+ "stockvalue.note": "Note",
+ "stockvalue.save": "Save karein",
+ "stockvalue.saved": "Save ho gaya",
+ "stockvalue.bad": "0 ya us se zyada raqam likhein",
+ "stockvalue.history": "Pichli entries"
+}

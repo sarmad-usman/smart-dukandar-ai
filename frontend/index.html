@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Smart Dukandar AI</title>
+<meta name="description" content="Voice sales, credit ledger, stock and profit for your shop.">
+<meta name="theme-color" content="#17613B">
+<link rel="manifest" href="/manifest.webmanifest">
+<link rel="icon" href="/icons/icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/icons/apple-touch-icon.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="apple-mobile-web-app-title" content="Dukandar">
+<script>
+  try {
+    document.documentElement.dataset.theme = "light";
+    var l = localStorage.getItem("dukandar.lang") || "en";
+    document.documentElement.lang = l === "ur" ? "ur" : "en";
+    document.documentElement.dir = l === "ur" ? "rtl" : "ltr";
+  } catch (e) {}
+</script>
+</head>
+<body>
+<div id="root"></div>
+    <script>
+      /* Development only: a service worker left over from an older run would serve old copies of the pages.
+         On localhost it is removed once and the page reloads, so the newest code always shows. */
+      (function () {
+        var dev = /^(localhost|127\.0\.0\.1)$/.test(location.hostname) && location.port === "5173";
+        if (!dev || !("serviceWorker" in navigator)) return;
+        navigator.serviceWorker.getRegistrations().then(function (rs) {
+          var had = rs.length > 0;
+          return Promise.all(rs.map(function (r) { return r.unregister(); }))
+            .then(function () { return window.caches ? caches.keys() : []; })
+            .then(function (ks) { had = had || ks.length > 0; return Promise.all(ks.map(function (k) { return caches.delete(k); })); })
+            .then(function () { if (had && !sessionStorage.getItem("sw-cleared")) { sessionStorage.setItem("sw-cleared", "1"); location.reload(); } });
+        }).catch(function () {});
+      })();
+    </script>
+<script type="module" src="/src/main.jsx"></script>
+</body>
+</html>

@@ -1,0 +1,21 @@
+{
+ "admin.title": "Admin",
+ "admin.sub": "Dukanein, plan aur rasai",
+ "admin.newShop": "Nayi dukan",
+ "admin.planRequests": "Plan ki darkhwastein",
+ "admin.noRequests": "Koi pending request nahi",
+ "admin.approve": "Manzoor",
+ "admin.reject": "Mustarad",
+ "admin.approved": "Plan manzoor",
+ "admin.rejected": "Request mustarad",
+ "admin.shops": "Dukanein",
+ "admin.noShops": "Abhi koi dukan nahi",
+ "admin.shop": "Dukan ka naam",
+ "admin.loginId": "Login ID",
+ "admin.city": "Shehar",
+ "admin.plan": "Plan",
+ "admin.voice": "Voice istemal",
+ "admin.active": "Active",
+ "admin.created": "Dukan ban gayi",
+ "admin.tokens": "AI tokens (mahina)"
+}

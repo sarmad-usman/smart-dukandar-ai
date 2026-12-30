@@ -1,0 +1,310 @@
+{
+  "data": "SYNTHETIC (generated in ml/synth.py, not real shop data)",
+  "risk_random_forest": {
+    "n_rows": 800,
+    "n_customers": 80,
+    "split": "by customer (GroupShuffleSplit 80/20)",
+    "test_rows": 160,
+    "test_customers": 16,
+    "target_macro_f1": 0.82,
+    "best_params": {
+      "max_depth": 8,
+      "min_samples_leaf": 3
+    },
+    "holdout_macro_f1": 0.763,
+    "group_cv5_macro_f1_mean": 0.739,
+    "group_cv5_macro_f1_std": 0.059,
+    "accuracy": 0.831,
+    "majority_baseline_accuracy": 0.631,
+    "confusion_matrix_rows_true_Safe_Medium_High": [
+      [
+        91,
+        10,
+        0
+      ],
+      [
+        5,
+        29,
+        7
+      ],
+      [
+        0,
+        5,
+        13
+      ]
+    ],
+    "report": {
+      "Safe": {
+        "precision": 0.9479166666666666,
+        "recall": 0.900990099009901,
+        "f1-score": 0.9238578680203046,
+        "support": 101.0
+      },
+      "Medium": {
+        "precision": 0.6590909090909091,
+        "recall": 0.7073170731707317,
+        "f1-score": 0.6823529411764706,
+        "support": 41.0
+      },
+      "High": {
+        "precision": 0.65,
+        "recall": 0.7222222222222222,
+        "f1-score": 0.6842105263157895,
+        "support": 18.0
+      },
+      "accuracy": 0.83125,
+      "macro avg": {
+        "precision": 0.7523358585858585,
+        "recall": 0.7768431314676184,
+        "f1-score": 0.7634737785041882,
+        "support": 160.0
+      },
+      "weighted avg": {
+        "precision": 0.8403894412878786,
+        "recall": 0.83125,
+        "f1-score": 0.8350119045748142,
+        "support": 160.0
+      }
+    },
+    "importance": {
+      "repay_ratio": 0.352,
+      "days_since_payment": 0.264,
+      "limit_use": 0.133,
+      "late_events": 0.09,
+      "balance": 0.079,
+      "purchases_30d": 0.044,
+      "credit_limit": 0.039
+    },
+    "note": "Labels come from a hidden rule plus noise (sd 0.35), so there is an irreducible error ceiling."
+  },
+  "forecast_ridge": {
+    "summary": {
+      "target_mape_pct": 18,
+      "split": "temporal 80/20, rolling origin, alpha chosen on a chronological validation slice of the training part",
+      "mape_7day_total_pct": 18.3,
+      "mape_baseline_moving_avg_pct": 23.7,
+      "mape_daily_pct": 46.1,
+      "skus_where_ridge_beats_baseline": 16,
+      "n_skus": 25,
+      "target_met": false
+    },
+    "per_sku": {
+      "Aata 5 kg": {
+        "alpha": 60.0,
+        "mape_7day_total": 13.8,
+        "mape_baseline": 8.9
+      },
+      "Anday dozen": {
+        "alpha": 60.0,
+        "mape_7day_total": 12.4,
+        "mape_baseline": 24.6
+      },
+      "Besan 500 g": {
+        "alpha": 20.0,
+        "mape_7day_total": 8.8,
+        "mape_baseline": 10.9
+      },
+      "Biscuit pack": {
+        "alpha": 1.0,
+        "mape_7day_total": 13.1,
+        "mape_baseline": 21.1
+      },
+      "Bread": {
+        "alpha": 0.1,
+        "mape_7day_total": 11.2,
+        "mape_baseline": 21.4
+      },
+      "Candle pack": {
+        "alpha": 60.0,
+        "mape_7day_total": 16.8,
+        "mape_baseline": 29.1
+      },
+      "Chai whitener": {
+        "alpha": 60.0,
+        "mape_7day_total": 13.9,
+        "mape_baseline": 11.7
+      },
+      "Chawal 1 kg": {
+        "alpha": 60.0,
+        "mape_7day_total": 10.9,
+        "mape_baseline": 12.2
+      },
+      "Cheeni 1 kg": {
+        "alpha": 0.1,
+        "mape_7day_total": 51.7,
+        "mape_baseline": 93.0
+      },
+      "Cooking oil 1 L": {
+        "alpha": 60.0,
+        "mape_7day_total": 27.0,
+        "mape_baseline": 25.3
+      },
+      "Daal Chana 1 kg": {
+        "alpha": 5.0,
+        "mape_7day_total": 4.4,
+        "mape_baseline": 6.3
+      },
+      "Daal Masoor 1 kg": {
+        "alpha": 60.0,
+        "mape_7day_total": 37.3,
+        "mape_baseline": 11.4
+      },
+      "Doodh 1 L": {
+        "alpha": 20.0,
+        "mape_7day_total": 20.4,
+        "mape_baseline": 46.6
+      },
+      "Ghee 1 kg": {
+        "alpha": 60.0,
+        "mape_7day_total": 6.9,
+        "mape_baseline": 9.6
+      },
+      "Haldi 200 g": {
+        "alpha": 1.0,
+        "mape_7day_total": 12.9,
+        "mape_baseline": 12.0
+      },
+      "Lal mirch 200 g": {
+        "alpha": 5.0,
+        "mape_7day_total": 21.9,
+        "mape_baseline": 19.5
+      },
+      "Lifebuoy soap": {
+        "alpha": 0.1,
+        "mape_7day_total": 14.4,
+        "mape_baseline": 19.2
+      },
+      "Lux soap": {
+        "alpha": 60.0,
+        "mape_7day_total": 52.6,
+        "mape_baseline": 84.7
+      },
+      "Maggi noodles": {
+        "alpha": 0.1,
+        "mape_7day_total": 24.3,
+        "mape_baseline": 9.5
+      },
+      "Matches": {
+        "alpha": 1.0,
+        "mape_7day_total": 21.2,
+        "mape_baseline": 20.7
+      },
+      "Namak 800 g": {
+        "alpha": 60.0,
+        "mape_7day_total": 11.8,
+        "mape_baseline": 16.9
+      },
+      "Rusk": {
+        "alpha": 60.0,
+        "mape_7day_total": 11.8,
+        "mape_baseline": 20.1
+      },
+      "Sooji 1 kg": {
+        "alpha": 60.0,
+        "mape_7day_total": 15.8,
+        "mape_baseline": 6.9
+      },
+      "Surf Excel 1 kg": {
+        "alpha": 60.0,
+        "mape_7day_total": 12.6,
+        "mape_baseline": 30.8
+      },
+      "Tapal Danedar patti": {
+        "alpha": 60.0,
+        "mape_7day_total": 9.4,
+        "mape_baseline": 21.0
+      }
+    }
+  },
+  "sales_total_ridge": {
+    "n_days": 420,
+    "split": "temporal 80/20",
+    "mape_7day_total_pct": 7.7,
+    "mape_baseline_moving_avg_pct": 7.7,
+    "mape_daily_pct": 13.0,
+    "daily_rel_std": 0.167,
+    "target_met": true
+  },
+  "anomaly_isolation_forest": {
+    "train_days": 600,
+    "test_days": 800,
+    "contamination": 0.04,
+    "precision": 0.927,
+    "recall": 0.95,
+    "f1": 0.938,
+    "recall_by_kind": {
+      "sales_crash": 0.88,
+      "expense_spike": 0.88,
+      "custom_prices": 1.0,
+      "sales_spike": 1.0,
+      "returns_burst": 1.0,
+      "big_basket": 1.0
+    },
+    "false_alarm_rate_on_normal_days": 0.004
+  },
+  "segments_kmeans": {
+    "n_customers": 480,
+    "k": 4,
+    "silhouette": 0.549,
+    "adjusted_rand_vs_true_archetype": 0.905,
+    "label_agreement": 0.965,
+    "cluster_names": {
+      "3": "at_risk",
+      "0": "loyal",
+      "1": "new",
+      "2": "regular"
+    }
+  },
+  "price_ridge": {
+    "n_rows": 8000,
+    "split": "80/20 random",
+    "r2_log_demand": 0.758,
+    "elasticity_mae": 0.329,
+    "elasticity_corr": 0.686
+  },
+  "apriori_top_rules": [
+    {
+      "if": "Cheeni 1 kg",
+      "then": "Chai patti",
+      "support": 0.144,
+      "confidence": 0.727,
+      "lift": 2.23
+    },
+    {
+      "if": "Chai patti",
+      "then": "Cheeni 1 kg",
+      "support": 0.144,
+      "confidence": 0.441,
+      "lift": 2.23
+    },
+    {
+      "if": "Aata 5 kg",
+      "then": "Cooking oil 1 L",
+      "support": 0.127,
+      "confidence": 0.649,
+      "lift": 2.12
+    },
+    {
+      "if": "Cooking oil 1 L",
+      "then": "Aata 5 kg",
+      "support": 0.127,
+      "confidence": 0.415,
+      "lift": 2.12
+    },
+    {
+      "if": "Daal",
+      "then": "Chawal",
+      "support": 0.101,
+      "confidence": 0.524,
+      "lift": 1.96
+    },
+    {
+      "if": "Doodh",
+      "then": "Bread",
+      "support": 0.119,
+      "confidence": 0.582,
+      "lift": 1.93
+    }
+  ],
+  "apriori_n_rules": 6
+}

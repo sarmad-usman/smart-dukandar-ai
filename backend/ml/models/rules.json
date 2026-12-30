@@ -1,0 +1,44 @@
+[
+  {
+    "if": "Cheeni 1 kg",
+    "then": "Chai patti",
+    "support": 0.144,
+    "confidence": 0.727,
+    "lift": 2.23
+  },
+  {
+    "if": "Chai patti",
+    "then": "Cheeni 1 kg",
+    "support": 0.144,
+    "confidence": 0.441,
+    "lift": 2.23
+  },
+  {
+    "if": "Aata 5 kg",
+    "then": "Cooking oil 1 L",
+    "support": 0.127,
+    "confidence": 0.649,
+    "lift": 2.12
+  },
+  {
+    "if": "Cooking oil 1 L",
+    "then": "Aata 5 kg",
+    "support": 0.127,
+    "confidence": 0.415,
+    "lift": 2.12
+  },
+  {
+    "if": "Daal",
+    "then": "Chawal",
+    "support": 0.101,
+    "confidence": 0.524,
+    "lift": 1.96
+  },
+  {
+    "if": "Doodh",
+    "then": "Bread",
+    "support": 0.119,
+    "confidence": 0.582,
+    "lift": 1.93
+  }
+]

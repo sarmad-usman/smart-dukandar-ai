@@ -1,0 +1,24 @@
+{
+  "name": "Smart Dukandar AI",
+  "short_name": "Dukandar",
+  "description": "Aap ki dukaan, aap ki awaaz. Sale, udhaar, stock aur munafa ek jagah.",
+  "id": "/",
+  "related_applications": [{"platform": "webapp", "url": "/manifest.webmanifest"}],
+  "start_url": "/?source=pwa",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#17613B",
+  "theme_color": "#17613B",
+  "lang": "ur-PK",
+  "categories": ["business", "finance", "productivity"],
+  "icons": [
+    { "src": "/icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "/icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "/icons/maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ],
+  "shortcuts": [
+    { "name": "Voice sale", "url": "/counter?voice=1", "icons": [{ "src": "/icons/icon-192.png", "sizes": "192x192" }] },
+    { "name": "Udhaar khata", "url": "/udhaar", "icons": [{ "src": "/icons/icon-192.png", "sizes": "192x192" }] }
+  ]
+}

@@ -1,0 +1,19 @@
+{
+ "usage.title": "Is mahine aapka istemal",
+ "usage.ofLimit": "{n} mein se awaz ki entries",
+ "usage.unlimited": "awaz ki entries (koi hadd nahi)",
+ "usage.resets": "{d} ko dobara 0 se shuru",
+ "usage.voiceEntries": "Istemal shuda awaz entries",
+ "usage.calls": "AI requests",
+ "usage.tokens": "AI tokens",
+ "usage.inOut": "{i} in, {o} out",
+ "usage.speed": "Average raftaar",
+ "usage.failed": "Service errors",
+ "usage.failedNote": "aapke hisab mein nahi",
+ "usage.byDay": "Roz ki requests",
+ "usage.when": "Kab",
+ "usage.kind": "Qism",
+ "usage.voice": "Awaz",
+ "usage.typed": "Likha hua",
+ "usage.notCounted": "shumar nahi"
+}

@@ -1,0 +1,20 @@
+{
+ "suppliers.title": "Suppliers",
+ "suppliers.sub": "Suppliers ke bill aur adaigiyan",
+ "suppliers.addEntry": "Entry shamil karein",
+ "suppliers.totalOwed": "Kul hum par baqi",
+ "suppliers.count": "Suppliers",
+ "suppliers.empty": "Abhi koi supplier nahi",
+ "suppliers.billed": "Bill",
+ "suppliers.paid": "Ada",
+ "suppliers.owed": "Humare zimme",
+ "suppliers.kind": "Qism",
+ "suppliers.bill": "Bill mila",
+ "suppliers.payment": "Adaigi ki",
+ "suppliers.name": "Supplier ka naam",
+ "suppliers.amount": "Raqam",
+ "suppliers.note": "Note",
+ "suppliers.saved": "Entry save ho gayi",
+ "suppliers.noHistory": "Abhi koi entry nahi",
+ "suppliers.date": "Tarikh"
+}

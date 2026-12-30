@@ -1,0 +1,111 @@
+# Runs from the repository root; all Python work happens in ./backend.
+name: CI
+
+on:
+  push:
+    branches: [main, master]
+  pull_request:
+
+concurrency:
+  group: ci-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  test:
+    name: Tests (Python ${{ matrix.python }})
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        python: ["3.11", "3.13"]
+    defaults:
+      run:
+        working-directory: backend
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: ${{ matrix.python }}
+          cache: pip
+          cache-dependency-path: backend/requirements.txt
+      - run: pip install -r requirements.txt
+      - name: Unit tests and golden-set integrity checks
+        run: python -m pytest tests eval -q
+      - name: Evaluation gate (stub mode, offline)
+        run: python -m eval.evaluate --gate
+      - name: Upload evaluation report
+        if: matrix.python == '3.11'
+        uses: actions/upload-artifact@v4
+        with:
+          name: eval-report-stub
+          path: |
+            backend/eval/report.json
+            backend/eval/REPORT.md
+
+  ml-train:
+    name: ML training smoke test
+    runs-on: ubuntu-latest
+    needs: test
+    defaults:
+      run:
+        working-directory: backend
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+          cache: pip
+          cache-dependency-path: backend/requirements.txt
+      - run: pip install -r requirements.txt
+      # No quick mode exists: this is the full run (about a minute). Synthetic data only.
+      - run: python -m ml.train > /dev/null
+      - name: Models load and the API tests still pass with trained files present
+        run: python -m pytest tests -q
+      - uses: actions/upload-artifact@v4
+        with:
+          name: ml-metrics
+          path: backend/ml/models/metrics.json
+
+  lint:
+    name: Lint (ruff, real errors only, non-blocking)
+    runs-on: ubuntu-latest
+    continue-on-error: true
+    steps:
+      - uses: actions/checkout@v4
+      - run: pip install ruff
+      - run: ruff check backend --select E9,F63,F7,F82
+
+  docker:
+    name: Docker build and health check
+    runs-on: ubuntu-latest
+    needs: test
+    steps:
+      - uses: actions/checkout@v4
+      - name: Build image
+        run: docker build -t smart-dukandar-api ./backend
+      - name: Start container and wait for /health
+        run: |
+          docker run -d --name api -p 8000:8000 -e DUKANDAR_SECRET=ci-only-secret-at-least-32-characters-long smart-dukandar-api
+          for i in $(seq 1 30); do
+            if curl -fsS http://localhost:8000/health; then exit 0; fi
+            sleep 2
+          done
+          docker logs api
+          exit 1
+
+  frontend:
+    name: Frontend build
+    runs-on: ubuntu-latest
+    if: hashFiles('frontend/package-lock.json') != ''
+    defaults:
+      run:
+        working-directory: frontend
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+          cache-dependency-path: frontend/package-lock.json
+      - run: npm ci
+      - run: npm run build --if-present

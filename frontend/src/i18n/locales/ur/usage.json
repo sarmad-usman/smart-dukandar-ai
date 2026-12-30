@@ -1,0 +1,19 @@
+{
+ "usage.title": "اس مہینے آپ کا استعمال",
+ "usage.ofLimit": "{n} میں سے آواز کی اندراجات",
+ "usage.unlimited": "آواز کی اندراجات (کوئی حد نہیں)",
+ "usage.resets": "{d} کو دوبارہ 0 سے شروع",
+ "usage.voiceEntries": "استعمال شدہ آواز اندراجات",
+ "usage.calls": "اے آئی درخواستیں",
+ "usage.tokens": "اے آئی ٹوکن",
+ "usage.inOut": "{i} اندر، {o} باہر",
+ "usage.speed": "اوسط رفتار",
+ "usage.failed": "سروس کی خرابیاں",
+ "usage.failedNote": "آپ کے حساب میں نہیں",
+ "usage.byDay": "روزانہ درخواستیں",
+ "usage.when": "کب",
+ "usage.kind": "قسم",
+ "usage.voice": "آواز",
+ "usage.typed": "لکھا ہوا",
+ "usage.notCounted": "شمار نہیں"
+}

@@ -1,0 +1,19 @@
+# docker compose up --build        (run inside the backend folder)
+# Put keys in a file named .env next to this one (copy .env.example). Never commit .env.
+services:
+  api:
+    build: .
+    ports:
+      - "8000:8000"
+    env_file:
+      - path: .env
+        required: false   # needs Docker Compose 2.24 or newer
+    environment:
+      DUKANDAR_DB: /data/dukandar.db
+      DUKANDAR_CORS: ${DUKANDAR_CORS:-http://localhost:5173}
+    volumes:
+      - dukandar-data:/data
+    restart: unless-stopped
+
+volumes:
+  dukandar-data:

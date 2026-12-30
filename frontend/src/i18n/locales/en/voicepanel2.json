@@ -1,0 +1,6 @@
+{
+ "counter.statusReady": "Ready",
+ "counter.statusListening": "Listening",
+ "counter.micRecHint": "Speak the item, quantity and customer",
+ "counter.tryLabel": "Try saying"
+}
