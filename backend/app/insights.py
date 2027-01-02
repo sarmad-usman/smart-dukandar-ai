@@ -48,6 +48,9 @@ def _load(name: str):
 
 
 # ------------------------------------------------------------------ credit risk
+DUE_DAYS = 30   # udhaar younger than this is not counted as overdue
+
+
 def risk_features(conn, shop_id: int, customer, today: Optional[date] = None) -> dict:
     today = today or date.today()
     rows = conn.execute("SELECT kind, amount, created_at FROM credit_ledger WHERE shop_id = ? AND customer_id = ? "
@@ -61,7 +64,19 @@ def risk_features(conn, shop_id: int, customer, today: Optional[date] = None) ->
     pays = [r["created_at"] for r in rows if r["kind"] == "payment"]
     ref = max(pays) if pays else (udhaar[0][0] if udhaar else None)
     days_since = min(90, (today - datetime.fromisoformat(ref).date()).days) if ref else 0
-    repay = round(min(1.0, settled / total_udhaar), 3) if total_udhaar else 1.0
+    # Grace period: an udhaar is only "due" after DUE_DAYS. Fresh udhaar must not look like a bad payer.
+    age = lambda ts: (today - datetime.fromisoformat(ts).date()).days
+    left = settled
+    open_ages = []                      # ages of udhaar entries still unpaid (payments cover the oldest first)
+    for ts, amt in udhaar:
+        if left >= amt:
+            left -= amt
+            continue
+        left = 0
+        open_ages.append(age(ts))
+    days_since = min(days_since, max(open_ages)) if open_ages else 0
+    due = sum(a for ts, a in udhaar if age(ts) > DUE_DAYS)
+    repay = round(min(1.0, settled / due), 3) if due else 1.0       # nothing due yet: nothing to repay yet
     since = (today - timedelta(days=30)).isoformat()
     purchases = conn.execute("SELECT COUNT(*) c FROM sales WHERE shop_id = ? AND customer_id = ? AND status = 'ok' "
                              "AND created_at >= ?", (shop_id, customer["id"], since)).fetchone()["c"]

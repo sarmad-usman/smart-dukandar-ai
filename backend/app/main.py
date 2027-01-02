@@ -545,6 +545,19 @@ def customers(shop=Depends(current_shop), conn=Depends(get_conn)):
     return [{**dict(r), "balance": bal.get(r["id"], 0)} for r in rows]
 
 
+@app.get("/customers/{code}/ledger")
+def customer_ledger(code: str, limit: int = Query(200, ge=1, le=1000), shop=Depends(current_shop), conn=Depends(get_conn)):
+    """Every udhaar / payment / return of one customer, newest first, with date and time."""
+    try:
+        cust = tools.find_customer(conn, shop["id"], code=code)
+    except ToolError:
+        raise HTTPException(404, f"Customer ID {code} nahi mila.")
+    rows = conn.execute("SELECT id, kind, amount, created_at, sale_id FROM credit_ledger "
+                        "WHERE shop_id = ? AND customer_id = ? ORDER BY created_at DESC, id DESC LIMIT ?",
+                        (shop["id"], cust["id"], limit)).fetchall()
+    return [dict(r) for r in rows]
+
+
 @app.get("/inventory")
 def inventory(shop=Depends(current_shop), conn=Depends(get_conn)):
     return [dict(r) for r in conn.execute(

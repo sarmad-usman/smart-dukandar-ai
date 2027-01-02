@@ -230,3 +230,22 @@ def test_ledger_check_catches_tampering(conn):
     conn.execute("UPDATE credit_ledger SET amount = amount + 10 WHERE sale_id = ?", (done["sale_id"],))
     bad = verify_sale(conn, 1, done["sale_id"])
     assert not bad["ok"] and any(c["name"].startswith("udhaar") and not c["ok"] for c in bad["checks"])
+
+
+def test_duplicate_customer_name_or_number_is_refused():
+    from app.db import connect, init_db
+    from app.security import hash_password
+    from app.tools import ToolError, dispatch
+    c = connect(":memory:")
+    init_db(c)
+    c.execute("INSERT INTO shops (name, owner, city, login_id, password_hash, created_at) VALUES (?,?,?,?,?,?)",
+              ("M", "S", "FSD", "m1", hash_password("pw"), "2026-10-01T10:00:00"))
+    c.commit()
+    add = lambda n, ph: dispatch(c, 1, "manage_credit", {"action": "add_customer", "customer_name": n, "phone": ph})
+    add("Ali", "0300-1234567")
+    for name, ph in (("ali ", "0300-9999999"), ("Ali Khan", "+92 300 1234567")):   # same name / same number
+        with pytest.raises(ToolError, match="pehle se register"):
+            add(name, ph)
+    add("Bilal", "0300-7654321")
+    with pytest.raises(ToolError, match="pehle se register"):
+        dispatch(c, 1, "manage_credit", {"action": "update_phone", "customer_name": "Bilal", "phone": "0300 1234567"})

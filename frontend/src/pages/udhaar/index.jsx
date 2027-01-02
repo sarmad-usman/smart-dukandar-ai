@@ -4,7 +4,7 @@ import { Avatar, Badge, Button, Card, EmptyState, ErrorState, Field, Icon, Input
 import { useT, useI18n } from "../../i18n";
 import { useApi } from "../../lib/useApi";
 import { api } from "../../lib/api";
-import { rs } from "../../lib/format";
+import { rs, dayLabel, timeLabel } from "../../lib/format";
 import "./udhaar.css";
 
 const TONE = { High: "danger", Medium: "warn", Safe: "" };
@@ -93,6 +93,7 @@ function Detail() {
   const toast = useToast();
   const cust = useApi("/customers");
   const risk = useApi("/insights/risk");
+  const hist = useApi(`/customers/${code}/ledger`);
   const [sheet, setSheet] = useState(null);
   const [val, setVal] = useState("");
   const [err, setErr] = useState("");
@@ -110,7 +111,7 @@ function Detail() {
   const open = (k, v = "") => { setSheet(k); setVal(v); setErr(""); };
   async function run(args, ok) {
     setBusy(true); setErr("");
-    try { await api.tool("manage_credit", { customer_id: code, ...args }); toast.show(ok); setSheet(null); cust.reload(); risk.reload(); }
+    try { await api.tool("manage_credit", { customer_id: code, ...args }); toast.show(ok); setSheet(null); cust.reload(); risk.reload(); hist.reload(); }
     catch (x) { setErr(x.message); } finally { setBusy(false); }
   }
   async function loadStmt(l = stLang, d = days) {
@@ -151,6 +152,22 @@ function Detail() {
       {r && <Card title={<>{t("udhaar.riskWhy")} <Badge tone="info">{t("model.badge")}</Badge></>}>
         {r.reasons?.length ? <ul style={{ margin: 0, paddingInlineStart: 20 }}>{r.reasons.map((x, i) => <li key={i}>{x}</li>)}</ul> : <span className="muted">{t("udhaar.noReasons")}</span>}
       </Card>}
+
+      <Card title={t("udhaar.history")}>
+        {!hist.data?.length ? <span className="muted">{t("udhaar.historyEmpty")}</span> : (
+          <div className="stack" style={{ gap: 0 }}>
+            {hist.data.map((e) => (
+              <div key={e.id} className="row" style={{ justifyContent: "space-between", padding: "10px 0", borderBottom: "1px solid var(--border, #e6e2d8)" }}>
+                <div>
+                  <strong>{t(`udhaar.kind.${e.kind}`)}</strong>
+                  <div className="muted">{dayLabel(e.created_at)} {new Date(e.created_at).getFullYear()} · {timeLabel(e.created_at)}</div>
+                </div>
+                <strong style={{ color: e.kind === "udhaar" ? "var(--bad, #b3261e)" : "var(--good, #17613B)" }}>{e.kind === "udhaar" ? "+" : "−"}{rs(e.amount)}</strong>
+              </div>
+            ))}
+          </div>
+        )}
+      </Card>
 
       <Sheet open={sheet === "pay"} onClose={() => setSheet(null)} title={t("udhaar.receive")}>
         <form className="stack" onSubmit={(e) => { e.preventDefault(); run({ action: "payment", amount: numVal }, t("udhaar.received")); }}>

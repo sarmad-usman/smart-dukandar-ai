@@ -10,7 +10,11 @@ The ML models are trained on synthetic data, and this is stated openly in the mo
 
 **For the shop owner**
 - **Smart Counter:** record a sale by voice (Urdu, Punjabi, Saraiki, Pashto, Sindhi, English or a mix) or by hand. The app shows what it understood, keeps the items it recognised, and lets you correct everything before saving. A receipt is created for each sale.
+<<<<<<< HEAD
 - **Credit ledger:** balance and limit per customer, payments (also while making a new sale), statements, credit risk score.
+=======
+- **Credit ledger:** balance and limit per customer, a dated list of every udhaar and payment, statements, credit risk score. A name or mobile number can belong to only one customer.
+>>>>>>> 99c131e (Fix risk scoring grace period, add credit history, block duplicate customers)
 - **Inventory:** stock, prices and margins, low stock alerts, re-order with cash or credit payment, stock history.
 - **Supplier ledger:** bills with the goods bought, payments, balance owed to each supplier.
 - **Daily cash:** opening and closing cash, today at a glance (sales, items sold, expenses, profit), cash taken for personal use or added, and a day by day history with the items of every day.
@@ -52,6 +56,10 @@ New shops wait for the admin's approval. Set `DUKANDAR_REQUIRE_APPROVAL=0` to tu
 - Passwords are stored as scrypt hashes, never as plain text.
 - Settings, Security and data shows recent sign-ins, signs out every other device, changes the e-mail, downloads all data and deletes the account.
 - Sign-up needs the terms box ticked and is limited per connection.
+<<<<<<< HEAD
+=======
+- Every request is checked against the signed in shop, so one shop can never read another shop's data.
+>>>>>>> 99c131e (Fix risk scoring grace period, add credit history, block duplicate customers)
 - A sale is saved once even if the confirm button is pressed twice.
 - Times follow Pakistan time (`DUKANDAR_TZ`). Backups: `python scripts/backup.py`, see `docs/BACKUP.md`. Uptime check: `/api/health/ready`.
 - Change the seeded admin password before any online use, and never commit `.env`.
@@ -62,6 +70,7 @@ Pick the speaking language on the Counter page. Urdu is the default and also sui
 ## ML models
 Run `backend/train_models.ipynb` or `python -m ml.train` inside `backend`.
 
+<<<<<<< HEAD
 | Model | Use |
 |---|---|
 | Random Forest | credit risk of a customer |
@@ -70,12 +79,29 @@ Run `backend/train_models.ipynb` or `python -m ml.train` inside `backend`.
 | KMeans | customer groups |
 | Ridge regression | price suggestion |
 | Apriori | items bought together |
+=======
+| Model | Use | Score on held-out synthetic data |
+|---|---|---|
+| Random Forest | credit risk of a customer (Safe, Medium, High) | accuracy 0.83 (always guessing the majority class: 0.63), macro F1 0.76 |
+| Ridge regression | item demand forecast | MAPE 18.3% (14 day moving average: 23.7%) |
+| Ridge regression | total daily sales forecast | MAPE 7.7% |
+| Isolation Forest | unusual days | F1 0.94 |
+| KMeans | customer groups | silhouette 0.55 |
+| Ridge regression | price suggestion | R² 0.76 |
+| Apriori | items bought together | rules by support and lift |
+
+Credit risk looks only at udhaar that is older than 30 days, so a fresh udhaar never makes a customer look risky. Items without a trained forecast file fall back to a 14 day moving average.
+>>>>>>> 99c131e (Fix risk scoring grace period, add credit history, block duplicate customers)
 
 The training data is synthetic (`backend/ml/synth.py`), so the scores describe the method and not a real shop. Details, scores and limits are in `backend/ml/MODEL_CARD.md`.
 
 ## Tests
     cd backend
-    python -m pytest -q
+    python -m pytest -q tests
+
+More than 330 automated tests cover the API, sales and credit rules, stock, accounts, PDFs, security checks, the ML code and concurrent sales. The browser tests in `e2e/` need Playwright (`pip install playwright` and `playwright install chromium`).
+
+Load test (p95 response time, SQLite): 51 ms with 10 users, 383 ms with 50, 1.1 s with 150 and 3.0 s with 300, with no errors. The test found a stock race between two sales at the same moment, which is fixed with a guarded update and covered by `tests/test_concurrency.py`. Details: `docs/PERFORMANCE.md` and `docs/TESTING.md`.
 
 The browser tests are in `e2e/`. Notes on how everything was checked are in `docs/TESTING.md`.
 

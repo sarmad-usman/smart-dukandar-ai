@@ -2,6 +2,7 @@
 Every function takes an open sqlite3 connection and the caller's shop_id, so one shop can
 never touch another shop's rows. Writes happen inside one transaction (all or nothing)."""
 from .db import IntegrityError
+from .identity import norm_phone
 import sqlite3
 from datetime import datetime
 from typing import Any, Optional
@@ -32,6 +33,17 @@ def _now(now: Optional[datetime]) -> str:
 
 def _norm(text: str) -> str:
     return " ".join(text.lower().split())
+
+
+def _check_not_duplicate(conn, shop_id: int, name: Optional[str], phone: Optional[str], skip_id: Optional[int] = None):
+    """One person, one profile: the same name (any case / spacing) or the same mobile number is refused."""
+    for r in conn.execute("SELECT id, name, phone FROM customers WHERE shop_id = ?", (shop_id,)).fetchall():
+        if r["id"] == skip_id:
+            continue
+        if name and _norm(r["name"]) == _norm(name):
+            raise ToolError(f"{r['name']} pehle se register hai.")
+        if phone and norm_phone(phone) and norm_phone(r["phone"]) == norm_phone(phone):
+            raise ToolError(f"Yeh number {r['name']} ke naam par pehle se register hai.")
 
 
 # ---------------------------------------------------------------- lookups
@@ -241,6 +253,7 @@ def manage_credit(conn, shop_id: int, a: ManageCreditArgs, now: Optional[datetim
     if a.action == "add_customer":
         if not a.phone:
             raise ToolError("Naye customer ka mobile number zaroori hai (sirf ek baar liya jata hai).")
+        _check_not_duplicate(conn, shop_id, a.customer_name, a.phone)
         try:
             with conn:
                 n = conn.execute("SELECT COUNT(*) c FROM customers WHERE shop_id = ?", (shop_id,)).fetchone()["c"]
@@ -261,6 +274,7 @@ def manage_credit(conn, shop_id: int, a: ManageCreditArgs, now: Optional[datetim
         # The only way a stored number ever changes: an explicit request from the shopkeeper.
         if not a.phone:
             raise ToolError("Naya mobile number batayein.")
+        _check_not_duplicate(conn, shop_id, None, a.phone, skip_id=customer["id"])
         with conn:
             conn.execute("UPDATE customers SET phone = ? WHERE id = ?", (a.phone, customer["id"]))
         return {"action": "update_phone", "customer": customer["name"], "customer_id": customer["code"],

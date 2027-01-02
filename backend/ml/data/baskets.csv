@@ -1,0 +1,3001 @@
+basket_id,items
+0,Chawal
+1,"Aata 5 kg, Bread"
+2,Cheeni 1 kg
+3,"Chawal, Daal, Namak"
+4,"Bread, Chai patti"
+5,"Bread, Cooking oil 1 L, Namak"
+6,"Chai patti, Cheeni 1 kg, Doodh"
+7,Daal
+8,"Biscuit, Bread, Cheeni 1 kg, Doodh"
+9,"Aata 5 kg, Biscuit, Cooking oil 1 L"
+10,"Chawal, Cooking oil 1 L, Namak"
+11,"Biscuit, Bread, Doodh"
+12,"Aata 5 kg, Biscuit, Chai patti, Cooking oil 1 L"
+13,"Biscuit, Daal"
+14,"Cheeni 1 kg, Daal"
+15,"Bread, Doodh, Namak"
+16,"Chai patti, Chawal, Cheeni 1 kg"
+17,"Bread, Daal, Doodh"
+18,Chai patti
+19,Chai patti
+20,"Biscuit, Daal"
+21,Chawal
+22,"Biscuit, Cooking oil 1 L"
+23,Cooking oil 1 L
+24,"Bread, Chai patti, Cheeni 1 kg, Cooking oil 1 L, Doodh"
+25,"Bread, Chai patti, Cheeni 1 kg, Daal, Doodh"
+26,Cooking oil 1 L
+27,"Biscuit, Chawal"
+28,"Aata 5 kg, Bread, Cooking oil 1 L"
+29,"Chai patti, Cheeni 1 kg"
+30,"Bread, Chai patti, Chawal, Daal"
+31,"Aata 5 kg, Chawal, Cooking oil 1 L, Daal"
+32,"Bread, Cooking oil 1 L, Namak"
+33,"Bread, Chai patti"
+34,"Aata 5 kg, Cooking oil 1 L, Namak"
+35,"Biscuit, Bread, Chawal, Doodh"
+36,"Biscuit, Bread, Chai patti, Cheeni 1 kg, Doodh"
+37,"Chawal, Cooking oil 1 L, Doodh"
+38,Chawal
+39,"Biscuit, Daal"
+40,Cooking oil 1 L
+41,"Chawal, Daal"
+42,"Bread, Chai patti, Chawal, Cheeni 1 kg"
+43,"Chai patti, Daal"
+44,"Biscuit, Bread, Chai patti, Doodh"
+45,"Cooking oil 1 L, Doodh"
+46,"Aata 5 kg, Biscuit, Cooking oil 1 L"
+47,"Aata 5 kg, Cooking oil 1 L"
+48,"Chai patti, Namak"
+49,"Aata 5 kg, Cooking oil 1 L, Namak"
+50,"Aata 5 kg, Cooking oil 1 L, Namak"
+51,"Chai patti, Chawal, Cheeni 1 kg"
+52,Cooking oil 1 L
+53,Chai patti
+54,"Chai patti, Daal"
+55,"Chawal, Cooking oil 1 L, Namak"
+56,"Biscuit, Namak"
+57,"Chai patti, Cheeni 1 kg"
+58,"Biscuit, Bread"
+59,"Biscuit, Chawal"
+60,Biscuit
+61,"Bread, Daal, Doodh"
+62,Chai patti
+63,"Cheeni 1 kg, Doodh"
+64,Chawal
+65,"Bread, Chawal, Doodh, Namak"
+66,Chawal
+67,"Aata 5 kg, Cooking oil 1 L"
+68,"Bread, Cooking oil 1 L, Doodh"
+69,Chai patti
+70,Namak
+71,"Biscuit, Chai patti, Daal"
+72,Chai patti
+73,Bread
+74,"Biscuit, Bread, Chawal, Daal, Doodh"
+75,"Bread, Doodh"
+76,"Chawal, Daal"
+77,Cooking oil 1 L
+78,"Biscuit, Cooking oil 1 L, Daal"
+79,Chawal
+80,Chawal
+81,"Biscuit, Bread, Chai patti"
+82,Bread
+83,"Aata 5 kg, Bread, Chai patti, Doodh"
+84,"Aata 5 kg, Chai patti, Chawal, Cheeni 1 kg, Cooking oil 1 L"
+85,"Aata 5 kg, Chai patti, Daal"
+86,"Aata 5 kg, Bread, Chawal, Cooking oil 1 L, Daal"
+87,Namak
+88,Chawal
+89,"Bread, Doodh"
+90,"Biscuit, Chawal, Daal, Namak"
+91,"Bread, Chai patti, Daal"
+92,"Biscuit, Doodh"
+93,"Chai patti, Daal, Namak"
+94,"Biscuit, Chai patti"
+95,Bread
+96,"Biscuit, Chai patti, Namak"
+97,"Bread, Doodh"
+98,"Chai patti, Cooking oil 1 L"
+99,"Biscuit, Chai patti, Cheeni 1 kg"
+100,"Chawal, Daal, Namak"
+101,"Aata 5 kg, Chawal, Cooking oil 1 L, Daal, Namak"
+102,"Biscuit, Bread, Chai patti, Doodh"
+103,"Chai patti, Cheeni 1 kg"
+104,"Aata 5 kg, Chai patti, Cooking oil 1 L, Namak"
+105,"Daal, Namak"
+106,"Biscuit, Chawal, Doodh"
+107,"Chawal, Cooking oil 1 L, Daal"
+108,"Aata 5 kg, Bread, Cooking oil 1 L, Doodh"
+109,"Biscuit, Bread, Cooking oil 1 L, Doodh"
+110,"Aata 5 kg, Cooking oil 1 L"
+111,"Bread, Cooking oil 1 L"
+112,"Biscuit, Bread, Doodh"
+113,"Biscuit, Chawal, Daal"
+114,"Aata 5 kg, Biscuit"
+115,Namak
+116,"Aata 5 kg, Chawal, Cooking oil 1 L"
+117,Chawal
+118,Doodh
+119,"Biscuit, Chawal"
+120,"Aata 5 kg, Chai patti, Cheeni 1 kg, Cooking oil 1 L"
+121,"Biscuit, Chai patti, Namak"
+122,"Aata 5 kg, Cooking oil 1 L"
+123,"Chai patti, Chawal, Cheeni 1 kg, Doodh"
+124,Chai patti
+125,Cooking oil 1 L
+126,Cooking oil 1 L
+127,"Aata 5 kg, Daal"
+128,"Aata 5 kg, Bread, Doodh"
+129,"Biscuit, Chai patti, Cheeni 1 kg, Daal"
+130,"Chawal, Daal"
+131,"Biscuit, Chawal, Namak"
+132,"Aata 5 kg, Bread, Cooking oil 1 L, Doodh"
+133,"Bread, Chawal"
+134,Chawal
+135,Cooking oil 1 L
+136,"Biscuit, Bread, Chawal"
+137,Bread
+138,"Cheeni 1 kg, Namak"
+139,"Chai patti, Doodh"
+140,Chai patti
+141,"Chai patti, Cheeni 1 kg, Cooking oil 1 L"
+142,Aata 5 kg
+143,"Biscuit, Bread, Doodh"
+144,Bread
+145,"Chawal, Namak"
+146,"Bread, Cheeni 1 kg"
+147,"Chawal, Doodh, Namak"
+148,Daal
+149,"Chai patti, Chawal, Cheeni 1 kg, Daal"
+150,"Chai patti, Namak"
+151,"Biscuit, Chai patti, Cheeni 1 kg"
+152,"Chai patti, Cheeni 1 kg"
+153,"Aata 5 kg, Biscuit, Namak"
+154,Cheeni 1 kg
+155,"Biscuit, Chai patti, Chawal"
+156,"Aata 5 kg, Chai patti, Cheeni 1 kg, Cooking oil 1 L, Daal"
+157,"Chai patti, Cheeni 1 kg, Cooking oil 1 L"
+158,"Chai patti, Cheeni 1 kg, Cooking oil 1 L"
+159,"Chawal, Namak"
+160,"Biscuit, Chai patti, Cheeni 1 kg"
+161,Namak
+162,"Aata 5 kg, Chawal, Cooking oil 1 L, Daal"
+163,"Cooking oil 1 L, Namak"
+164,"Chawal, Doodh"
+165,"Bread, Chai patti, Doodh"
+166,"Biscuit, Cooking oil 1 L"
+167,Daal
+168,Chai patti
+169,"Aata 5 kg, Chawal, Cooking oil 1 L, Daal"
+170,"Bread, Chai patti, Doodh, Namak"
+171,"Aata 5 kg, Bread, Chawal, Cooking oil 1 L, Daal"
+172,"Aata 5 kg, Bread, Cooking oil 1 L"
+173,"Aata 5 kg, Chai patti"
+174,"Biscuit, Cooking oil 1 L"
+175,"Biscuit, Cooking oil 1 L"
+176,"Biscuit, Doodh"
+177,Aata 5 kg
+178,"Biscuit, Bread"
+179,"Biscuit, Cooking oil 1 L, Namak"
+180,"Aata 5 kg, Cooking oil 1 L, Daal"
+181,"Aata 5 kg, Chai patti, Cheeni 1 kg"
+182,"Bread, Chai patti, Cheeni 1 kg, Doodh, Namak"
+183,Chawal
+184,"Bread, Chai patti, Cheeni 1 kg, Namak"
+185,"Bread, Chai patti, Daal, Doodh"
+186,Biscuit
+187,"Aata 5 kg, Daal"
+188,"Bread, Chawal, Daal, Namak"
+189,"Aata 5 kg, Chai patti, Namak"
+190,"Chawal, Cooking oil 1 L, Namak"
+191,"Chai patti, Chawal, Cooking oil 1 L"
+192,"Bread, Chai patti, Cheeni 1 kg, Doodh"
+193,"Biscuit, Bread, Chai patti, Doodh"
+194,"Bread, Chai patti, Doodh"
+195,"Aata 5 kg, Biscuit, Cooking oil 1 L, Daal"
+196,"Cooking oil 1 L, Daal, Namak"
+197,"Chai patti, Chawal, Cheeni 1 kg"
+198,"Biscuit, Doodh, Namak"
+199,"Bread, Cooking oil 1 L, Daal"
+200,Namak
+201,"Bread, Cooking oil 1 L"
+202,"Aata 5 kg, Chai patti, Namak"
+203,"Bread, Cooking oil 1 L"
+204,Bread
+205,Chai patti
+206,Cheeni 1 kg
+207,"Biscuit, Bread, Namak"
+208,"Aata 5 kg, Cheeni 1 kg"
+209,"Chawal, Daal, Namak"
+210,"Cooking oil 1 L, Namak"
+211,Biscuit
+212,"Aata 5 kg, Chawal, Cooking oil 1 L"
+213,"Daal, Namak"
+214,"Biscuit, Bread, Cooking oil 1 L"
+215,Doodh
+216,"Bread, Cooking oil 1 L, Namak"
+217,Cheeni 1 kg
+218,"Biscuit, Bread, Chawal"
+219,Biscuit
+220,Aata 5 kg
+221,"Cheeni 1 kg, Doodh"
+222,"Bread, Chawal, Doodh"
+223,"Bread, Chai patti, Cheeni 1 kg"
+224,"Cheeni 1 kg, Daal"
+225,"Biscuit, Chai patti, Cheeni 1 kg"
+226,Namak
+227,"Biscuit, Chai patti, Cheeni 1 kg"
+228,"Chawal, Cheeni 1 kg"
+229,"Chawal, Daal, Doodh"
+230,"Bread, Chawal, Daal, Doodh, Namak"
+231,"Chawal, Namak"
+232,"Bread, Cheeni 1 kg, Daal"
+233,"Bread, Chawal, Doodh"
+234,Cooking oil 1 L
+235,Biscuit
+236,"Biscuit, Cooking oil 1 L, Daal"
+237,"Aata 5 kg, Cooking oil 1 L"
+238,Bread
+239,"Chai patti, Cheeni 1 kg"
+240,"Bread, Chai patti, Cheeni 1 kg"
+241,"Aata 5 kg, Biscuit, Doodh"
+242,"Bread, Doodh, Namak"
+243,"Chawal, Cooking oil 1 L, Doodh"
+244,"Chai patti, Cheeni 1 kg, Cooking oil 1 L"
+245,Bread
+246,Chai patti
+247,"Chai patti, Chawal, Cheeni 1 kg"
+248,Chawal
+249,"Chawal, Daal"
+250,"Chawal, Cooking oil 1 L, Daal"
+251,Chawal
+252,"Biscuit, Chai patti"
+253,Chai patti
+254,"Bread, Cooking oil 1 L"
+255,"Aata 5 kg, Biscuit, Namak"
+256,"Biscuit, Bread, Chai patti, Cheeni 1 kg, Doodh"
+257,Cooking oil 1 L
+258,"Biscuit, Bread, Chai patti, Cheeni 1 kg, Doodh"
+259,"Aata 5 kg, Bread, Cooking oil 1 L, Doodh"
+260,"Chai patti, Cheeni 1 kg"
+261,"Chai patti, Chawal"
+262,Cooking oil 1 L
+263,"Aata 5 kg, Cooking oil 1 L"
+264,"Bread, Cooking oil 1 L"
+265,"Chawal, Cooking oil 1 L"
+266,Bread
+267,"Biscuit, Doodh"
+268,"Chawal, Doodh"
+269,"Aata 5 kg, Cheeni 1 kg, Cooking oil 1 L"
+270,"Bread, Cheeni 1 kg"
+271,"Chai patti, Cheeni 1 kg"
+272,"Biscuit, Chai patti, Cheeni 1 kg"
+273,Cooking oil 1 L
+274,Cooking oil 1 L
+275,"Aata 5 kg, Chai patti, Cheeni 1 kg, Cooking oil 1 L, Daal"
+276,"Biscuit, Bread, Daal, Doodh"
+277,"Bread, Chai patti, Chawal, Cheeni 1 kg"
+278,"Chai patti, Chawal"
+279,"Bread, Doodh"
+280,"Bread, Doodh, Namak"
+281,"Bread, Cheeni 1 kg, Doodh"
+282,Chawal
+283,"Bread, Chai patti, Doodh, Namak"
+284,"Biscuit, Chai patti, Daal"
+285,Biscuit
+286,"Chai patti, Cheeni 1 kg"
+287,"Cooking oil 1 L, Namak"
+288,"Chai patti, Cooking oil 1 L"
+289,Namak
+290,"Aata 5 kg, Chai patti, Cooking oil 1 L"
+291,"Aata 5 kg, Chai patti, Cheeni 1 kg, Cooking oil 1 L"
+292,"Chai patti, Cheeni 1 kg"
+293,Doodh
+294,"Bread, Cooking oil 1 L, Daal, Doodh"
+295,"Chawal, Daal"
+296,"Aata 5 kg, Chai patti, Chawal, Cooking oil 1 L"
+297,Chawal
+298,"Aata 5 kg, Biscuit, Cooking oil 1 L"
+299,"Bread, Chawal, Cooking oil 1 L"
+300,"Bread, Chai patti"
+301,Chai patti
+302,"Biscuit, Chai patti, Namak"
+303,"Bread, Doodh"
+304,"Biscuit, Cooking oil 1 L, Namak"
+305,"Aata 5 kg, Cheeni 1 kg"
+306,"Aata 5 kg, Bread, Chai patti"
+307,"Aata 5 kg, Cheeni 1 kg, Cooking oil 1 L, Daal"
+308,"Biscuit, Bread, Chawal"
+309,"Bread, Daal"
+310,"Bread, Cooking oil 1 L"
+311,Daal
+312,"Aata 5 kg, Chai patti, Cheeni 1 kg, Cooking oil 1 L"
+313,"Biscuit, Bread, Chai patti, Doodh"
+314,Biscuit
+315,"Chai patti, Cheeni 1 kg, Namak"
+316,"Aata 5 kg, Cooking oil 1 L, Doodh"
+317,"Aata 5 kg, Cooking oil 1 L"
+318,"Chai patti, Cheeni 1 kg"
+319,Biscuit
+320,Daal
+321,"Biscuit, Cheeni 1 kg, Doodh"
+322,"Biscuit, Chawal, Cheeni 1 kg"
+323,"Aata 5 kg, Chai patti, Cheeni 1 kg"
+324,"Chai patti, Cheeni 1 kg, Namak"
+325,"Aata 5 kg, Cooking oil 1 L"
+326,"Biscuit, Chai patti"
+327,"Biscuit, Cooking oil 1 L"
+328,"Bread, Chawal, Doodh"
+329,Chawal
+330,Doodh
+331,"Bread, Chai patti, Doodh"
+332,"Bread, Chai patti, Doodh"
+333,"Bread, Chai patti, Cheeni 1 kg"
+334,"Chai patti, Cooking oil 1 L, Namak"
+335,"Aata 5 kg, Bread, Cooking oil 1 L, Doodh"
+336,Biscuit
+337,Namak
+338,Chawal
+339,Cooking oil 1 L
+340,"Aata 5 kg, Cooking oil 1 L"
+341,"Aata 5 kg, Cooking oil 1 L, Namak"
+342,"Biscuit, Chai patti"
+343,Aata 5 kg
+344,Chai patti
+345,"Aata 5 kg, Biscuit, Cooking oil 1 L"
+346,"Bread, Chai patti, Cheeni 1 kg"
+347,"Aata 5 kg, Biscuit, Chai patti, Cheeni 1 kg, Cooking oil 1 L"
+348,"Chai patti, Chawal, Namak"
+349,"Aata 5 kg, Namak"
+350,"Cheeni 1 kg, Cooking oil 1 L, Doodh"
+351,Chawal
+352,"Chawal, Namak"
+353,Biscuit
+354,"Bread, Doodh"
+355,"Bread, Doodh, Namak"
+356,"Aata 5 kg, Chawal, Cooking oil 1 L"
+357,"Aata 5 kg, Bread, Cooking oil 1 L"
+358,"Chawal, Daal"
+359,"Cheeni 1 kg, Cooking oil 1 L"
+360,"Bread, Cooking oil 1 L"
+361,Daal
+362,"Biscuit, Cheeni 1 kg"
+363,"Biscuit, Cooking oil 1 L, Doodh"
+364,Bread
+365,"Chawal, Namak"
+366,"Aata 5 kg, Bread, Cooking oil 1 L"
+367,"Aata 5 kg, Chawal, Cooking oil 1 L"
+368,"Chawal, Daal"
+369,"Aata 5 kg, Biscuit, Bread, Cooking oil 1 L"
+370,Daal
+371,"Chai patti, Cheeni 1 kg, Cooking oil 1 L, Doodh"
+372,"Bread, Chawal, Daal, Doodh, Namak"
+373,"Biscuit, Chai patti, Doodh"
+374,"Chai patti, Cooking oil 1 L, Namak"
+375,"Chawal, Cooking oil 1 L, Daal"
+376,Bread
+377,"Aata 5 kg, Bread, Chawal, Cooking oil 1 L"
+378,"Bread, Chawal"
+379,"Aata 5 kg, Biscuit, Bread"
+380,Bread
+381,"Aata 5 kg, Biscuit, Chawal, Cooking oil 1 L, Daal"
+382,"Biscuit, Namak"
+383,Namak
+384,"Biscuit, Chawal, Cheeni 1 kg"
+385,"Aata 5 kg, Cooking oil 1 L"
+386,"Chai patti, Chawal, Cooking oil 1 L, Daal"
+387,"Bread, Cooking oil 1 L"
+388,Doodh
+389,Namak
+390,"Bread, Chai patti"
+391,Bread
+392,"Chai patti, Chawal"
+393,Chai patti
+394,"Chai patti, Cooking oil 1 L, Daal"
+395,Chai patti
+396,"Aata 5 kg, Chai patti, Cheeni 1 kg"
+397,"Biscuit, Cheeni 1 kg"
+398,Doodh
+399,"Chawal, Daal"
+400,"Chai patti, Cooking oil 1 L, Daal"
+401,Cooking oil 1 L
+402,Daal
+403,Biscuit
+404,Biscuit
+405,Cooking oil 1 L
+406,Cheeni 1 kg
+407,Biscuit
+408,Bread
+409,"Aata 5 kg, Cooking oil 1 L"
+410,"Chai patti, Cheeni 1 kg"
+411,"Chawal, Doodh, Namak"
+412,"Biscuit, Bread, Namak"
+413,"Aata 5 kg, Chai patti, Cooking oil 1 L, Daal"
+414,"Bread, Chai patti, Cheeni 1 kg, Doodh"
+415,"Chai patti, Cheeni 1 kg"
+416,"Biscuit, Chawal, Cheeni 1 kg, Daal"
+417,Chai patti
+418,Namak
+419,Namak
+420,"Aata 5 kg, Biscuit, Cooking oil 1 L"
+421,"Bread, Cooking oil 1 L"
+422,"Bread, Doodh"
+423,"Chawal, Daal"
+424,"Chai patti, Daal"
+425,"Biscuit, Chai patti, Cheeni 1 kg, Daal"
+426,Bread
+427,"Chai patti, Chawal, Namak"
+428,"Aata 5 kg, Cooking oil 1 L"
+429,Namak
+430,"Biscuit, Chawal, Namak"
+431,"Aata 5 kg, Chai patti, Cooking oil 1 L"
+432,Chawal
+433,Cooking oil 1 L
+434,"Aata 5 kg, Bread, Cooking oil 1 L, Namak"
+435,"Biscuit, Chai patti, Cheeni 1 kg"
+436,"Biscuit, Doodh"
+437,Namak
+438,"Chai patti, Cooking oil 1 L"
+439,"Chai patti, Cooking oil 1 L, Doodh"
+440,"Chawal, Daal, Namak"
+441,Doodh
+442,"Chai patti, Chawal, Cooking oil 1 L"
+443,"Aata 5 kg, Cooking oil 1 L"
+444,"Aata 5 kg, Chai patti, Chawal, Cheeni 1 kg, Cooking oil 1 L"
+445,"Chawal, Daal"
+446,"Bread, Chai patti, Cheeni 1 kg, Doodh"
+447,"Chai patti, Chawal"
+448,"Bread, Doodh"
+449,"Biscuit, Bread, Doodh"
+450,"Biscuit, Chai patti, Chawal, Cheeni 1 kg"
+451,Chai patti
+452,"Aata 5 kg, Cooking oil 1 L"
+453,"Chawal, Cheeni 1 kg, Daal, Namak"
+454,"Aata 5 kg, Cooking oil 1 L"
+455,"Cheeni 1 kg, Namak"
+456,"Biscuit, Chai patti, Chawal"
+457,"Aata 5 kg, Bread, Cooking oil 1 L, Doodh"
+458,"Aata 5 kg, Chai patti, Cooking oil 1 L, Namak"
+459,"Chai patti, Chawal, Cheeni 1 kg, Namak"
+460,"Aata 5 kg, Bread, Namak"
+461,"Bread, Chawal, Daal"
+462,"Aata 5 kg, Biscuit, Bread"
+463,"Biscuit, Bread, Doodh"
+464,"Bread, Cheeni 1 kg"
+465,"Bread, Chawal, Doodh"
+466,"Cooking oil 1 L, Doodh"
+467,Cooking oil 1 L
+468,"Chawal, Daal"
+469,"Biscuit, Namak"
+470,Biscuit
+471,"Aata 5 kg, Chai patti, Cheeni 1 kg, Namak"
+472,Cheeni 1 kg
+473,Namak
+474,"Aata 5 kg, Cooking oil 1 L"
+475,"Chai patti, Cheeni 1 kg, Cooking oil 1 L"
+476,"Bread, Chawal, Namak"
+477,"Bread, Doodh"
+478,"Chai patti, Daal"
+479,Biscuit
+480,Biscuit
+481,"Chai patti, Chawal, Daal"
+482,"Bread, Chai patti"
+483,"Chawal, Cooking oil 1 L"
+484,Cooking oil 1 L
+485,"Chawal, Namak"
+486,"Biscuit, Bread, Namak"
+487,Chai patti
+488,"Chai patti, Chawal, Daal, Namak"
+489,"Biscuit, Chai patti, Cheeni 1 kg, Daal"
+490,"Chai patti, Chawal, Daal"
+491,"Aata 5 kg, Chai patti, Cheeni 1 kg, Cooking oil 1 L"
+492,"Chai patti, Cooking oil 1 L"
+493,"Bread, Chai patti"
+494,"Chai patti, Namak"
+495,Namak
+496,"Doodh, Namak"
+497,"Biscuit, Chawal, Daal"
+498,"Cheeni 1 kg, Doodh"
+499,"Chai patti, Cheeni 1 kg, Doodh"
+500,"Bread, Cheeni 1 kg"
+501,"Biscuit, Chai patti, Cheeni 1 kg, Doodh"
+502,Biscuit
+503,"Aata 5 kg, Bread, Cooking oil 1 L, Daal"
+504,Bread
+505,"Aata 5 kg, Chai patti, Cooking oil 1 L, Doodh"
+506,Chawal
+507,"Chai patti, Chawal"
+508,"Bread, Chawal"
+509,"Biscuit, Chai patti"
+510,Cooking oil 1 L
+511,"Aata 5 kg, Biscuit"
+512,"Chawal, Daal"
+513,"Biscuit, Bread, Doodh"
+514,"Chawal, Cheeni 1 kg, Cooking oil 1 L"
+515,"Aata 5 kg, Biscuit, Chai patti, Cheeni 1 kg"
+516,"Bread, Chai patti, Cooking oil 1 L"
+517,"Bread, Chai patti, Chawal, Cheeni 1 kg, Doodh"
+518,Chai patti
+519,Cooking oil 1 L
+520,"Doodh, Namak"
+521,"Aata 5 kg, Chai patti, Namak"
+522,"Chai patti, Namak"
+523,"Chai patti, Cheeni 1 kg"
+524,"Bread, Chawal, Daal"
+525,Chawal
+526,Cooking oil 1 L
+527,"Chai patti, Daal"
+528,"Chawal, Daal"
+529,"Chai patti, Chawal, Daal"
+530,"Biscuit, Chai patti, Chawal"
+531,"Aata 5 kg, Chai patti, Cheeni 1 kg"
+532,"Aata 5 kg, Cooking oil 1 L"
+533,"Bread, Chai patti, Cheeni 1 kg, Namak"
+534,"Chai patti, Cheeni 1 kg, Cooking oil 1 L, Namak"
+535,"Bread, Doodh, Namak"
+536,"Biscuit, Chawal, Daal, Namak"
+537,"Chai patti, Cooking oil 1 L"
+538,"Bread, Cooking oil 1 L, Doodh"
+539,"Bread, Chawal, Daal"
+540,"Aata 5 kg, Chai patti, Cheeni 1 kg, Cooking oil 1 L"
+541,"Bread, Chawal, Daal"
+542,"Chai patti, Cooking oil 1 L"
+543,Namak
+544,"Bread, Chai patti, Cooking oil 1 L, Doodh"
+545,Chai patti
+546,"Bread, Doodh"
+547,"Chai patti, Chawal, Daal"
+548,"Bread, Chai patti, Chawal"
+549,Bread
+550,"Chai patti, Chawal"
+551,"Chai patti, Cheeni 1 kg, Cooking oil 1 L"
+552,"Chai patti, Chawal, Daal"
+553,"Bread, Chawal, Doodh"
+554,Chai patti
+555,"Aata 5 kg, Cooking oil 1 L"
+556,"Chai patti, Chawal, Namak"
+557,"Bread, Doodh"
+558,"Aata 5 kg, Cooking oil 1 L"
+559,"Biscuit, Doodh, Namak"
+560,"Aata 5 kg, Daal"
+561,"Aata 5 kg, Cooking oil 1 L"
+562,"Bread, Chawal"
+563,"Biscuit, Chai patti, Chawal, Cheeni 1 kg, Daal"
+564,"Chawal, Cooking oil 1 L"
+565,"Biscuit, Chawal"
+566,"Chai patti, Chawal, Namak"
+567,"Chawal, Daal, Namak"
+568,"Aata 5 kg, Cooking oil 1 L"
+569,"Aata 5 kg, Biscuit, Cooking oil 1 L"
+570,"Biscuit, Bread, Doodh"
+571,"Biscuit, Cheeni 1 kg, Cooking oil 1 L"
+572,"Chawal, Daal"
+573,"Chai patti, Doodh, Namak"
+574,"Bread, Chai patti, Chawal, Daal, Doodh"
+575,"Cooking oil 1 L, Namak"
+576,"Aata 5 kg, Cooking oil 1 L"
+577,"Bread, Chawal, Daal, Doodh"
+578,"Chai patti, Chawal, Cheeni 1 kg, Daal"
+579,Doodh
+580,"Chawal, Cheeni 1 kg, Daal, Namak"
+581,Chai patti
+582,Chai patti
+583,"Aata 5 kg, Bread"
+584,"Chawal, Cooking oil 1 L"
+585,Biscuit
+586,"Aata 5 kg, Cooking oil 1 L"
+587,Biscuit
+588,Doodh
+589,Chawal
+590,"Aata 5 kg, Bread, Chai patti, Cheeni 1 kg, Cooking oil 1 L"
+591,Doodh
+592,Biscuit
+593,"Chawal, Daal"
+594,"Bread, Doodh"
+595,Biscuit
+596,"Biscuit, Bread"
+597,"Chawal, Daal"
+598,Chai patti
+599,"Bread, Chawal, Cooking oil 1 L"
+600,"Daal, Namak"
+601,"Bread, Doodh"
+602,"Aata 5 kg, Bread, Chawal, Daal"
+603,Chawal
+604,Biscuit
+605,Chawal
+606,"Bread, Cheeni 1 kg, Namak"
+607,Namak
+608,Chawal
+609,"Aata 5 kg, Cooking oil 1 L, Doodh"
+610,"Aata 5 kg, Cooking oil 1 L, Namak"
+611,"Chawal, Doodh, Namak"
+612,Cooking oil 1 L
+613,"Bread, Chai patti, Chawal"
+614,Chawal
+615,"Biscuit, Chai patti, Chawal"
+616,"Cooking oil 1 L, Daal"
+617,"Chai patti, Cheeni 1 kg"
+618,"Chawal, Cheeni 1 kg"
+619,"Bread, Daal"
+620,"Chawal, Doodh, Namak"
+621,Daal
+622,"Aata 5 kg, Bread, Chai patti, Cheeni 1 kg, Cooking oil 1 L, Doodh"
+623,"Bread, Namak"
+624,"Bread, Chai patti, Chawal, Cheeni 1 kg"
+625,"Cooking oil 1 L, Daal"
+626,Chawal
+627,"Biscuit, Chawal, Doodh"
+628,"Chai patti, Chawal, Doodh"
+629,"Chai patti, Daal"
+630,"Aata 5 kg, Biscuit, Chai patti, Cheeni 1 kg, Cooking oil 1 L"
+631,Namak
+632,"Bread, Chai patti, Cheeni 1 kg, Daal"
+633,Biscuit
+634,"Bread, Chawal, Namak"
+635,"Bread, Doodh"
+636,Chai patti
+637,"Biscuit, Chai patti, Cheeni 1 kg"
+638,Chai patti
+639,"Biscuit, Chawal"
+640,Chawal
+641,Daal
+642,Daal
+643,"Aata 5 kg, Bread, Cooking oil 1 L"
+644,Chai patti
+645,"Biscuit, Chawal"
+646,"Chai patti, Chawal"
+647,"Bread, Daal, Namak"
+648,"Biscuit, Chai patti, Chawal, Cheeni 1 kg"
+649,"Biscuit, Chawal, Daal"
+650,"Aata 5 kg, Biscuit, Doodh"
+651,"Chawal, Daal"
+652,Daal
+653,"Biscuit, Chawal, Daal"
+654,"Aata 5 kg, Cooking oil 1 L"
+655,"Aata 5 kg, Chai patti, Cooking oil 1 L, Doodh"
+656,"Aata 5 kg, Chai patti, Cheeni 1 kg, Cooking oil 1 L"
+657,Daal
+658,"Bread, Cooking oil 1 L, Namak"
+659,"Chai patti, Cheeni 1 kg, Cooking oil 1 L"
+660,"Bread, Namak"
+661,"Aata 5 kg, Biscuit, Cooking oil 1 L"
+662,"Aata 5 kg, Chai patti, Cooking oil 1 L"
+663,"Cheeni 1 kg, Daal"
+664,"Chai patti, Cheeni 1 kg, Cooking oil 1 L"
+665,"Bread, Chai patti, Daal"
+666,Aata 5 kg
+667,Doodh
+668,"Aata 5 kg, Chai patti, Chawal"
+669,"Bread, Chai patti, Daal, Doodh"
+670,"Biscuit, Chai patti, Chawal, Cheeni 1 kg"
+671,"Biscuit, Bread, Daal"
+672,"Bread, Daal, Doodh"
+673,"Biscuit, Chawal, Cooking oil 1 L"
+674,Bread
+675,"Aata 5 kg, Chai patti, Cheeni 1 kg"
+676,"Bread, Chawal, Daal"
+677,"Bread, Cooking oil 1 L, Doodh"
+678,"Biscuit, Chawal"
+679,Doodh
+680,"Aata 5 kg, Chai patti, Cheeni 1 kg"
+681,"Bread, Chai patti, Cheeni 1 kg, Daal, Doodh"
+682,Chai patti
+683,"Bread, Cooking oil 1 L, Doodh"
+684,"Aata 5 kg, Cheeni 1 kg, Cooking oil 1 L"
+685,"Chai patti, Cooking oil 1 L"
+686,"Aata 5 kg, Cooking oil 1 L, Daal"
+687,Chawal
+688,Cooking oil 1 L
+689,"Aata 5 kg, Chawal, Cooking oil 1 L, Namak"
+690,"Biscuit, Bread, Daal, Doodh"
+691,"Bread, Chai patti, Cheeni 1 kg"
+692,Daal
+693,"Bread, Chawal, Doodh"
+694,"Bread, Chawal, Cooking oil 1 L, Daal"
+695,"Aata 5 kg, Chai patti, Cooking oil 1 L"
+696,Namak
+697,"Aata 5 kg, Namak"
+698,"Bread, Cheeni 1 kg"
+699,"Cheeni 1 kg, Namak"
+700,Biscuit
+701,Biscuit
+702,Cooking oil 1 L
+703,"Biscuit, Chai patti, Cheeni 1 kg, Namak"
+704,"Bread, Chawal, Daal"
+705,"Chawal, Daal"
+706,Namak
+707,"Aata 5 kg, Chawal, Cooking oil 1 L"
+708,"Biscuit, Chai patti, Chawal"
+709,"Bread, Chai patti, Doodh"
+710,"Chawal, Cheeni 1 kg, Daal"
+711,Namak
+712,"Chai patti, Chawal, Cooking oil 1 L, Daal"
+713,Daal
+714,"Aata 5 kg, Chai patti"
+715,"Bread, Cheeni 1 kg, Doodh, Namak"
+716,"Bread, Chai patti, Cheeni 1 kg"
+717,Namak
+718,Aata 5 kg
+719,"Chawal, Daal"
+720,"Chawal, Daal"
+721,Chai patti
+722,"Chawal, Daal"
+723,"Aata 5 kg, Bread, Cooking oil 1 L, Doodh"
+724,"Aata 5 kg, Cooking oil 1 L, Doodh"
+725,Bread
+726,"Chawal, Daal"
+727,"Aata 5 kg, Chai patti, Cheeni 1 kg, Cooking oil 1 L"
+728,"Bread, Chai patti, Chawal, Cheeni 1 kg, Daal"
+729,"Aata 5 kg, Chawal, Cooking oil 1 L"
+730,"Chai patti, Chawal, Cheeni 1 kg, Namak"
+731,"Aata 5 kg, Chawal, Doodh"
+732,Biscuit
+733,"Chai patti, Chawal, Cheeni 1 kg, Daal"
+734,"Biscuit, Chai patti, Cheeni 1 kg, Doodh"
+735,"Bread, Cheeni 1 kg, Doodh"
+736,Chai patti
+737,Cheeni 1 kg
+738,"Bread, Chawal, Cooking oil 1 L, Doodh"
+739,Biscuit
+740,"Aata 5 kg, Biscuit, Cooking oil 1 L, Namak"
+741,"Aata 5 kg, Chai patti, Chawal, Daal"
+742,Cooking oil 1 L
+743,"Bread, Chai patti, Chawal, Doodh"
+744,"Bread, Cooking oil 1 L"
+745,"Aata 5 kg, Chai patti, Cooking oil 1 L"
+746,"Aata 5 kg, Bread"
+747,"Aata 5 kg, Daal"
+748,Doodh
+749,"Bread, Chawal"
+750,"Aata 5 kg, Cooking oil 1 L"
+751,"Bread, Chai patti, Cooking oil 1 L"
+752,"Chawal, Daal, Doodh"
+753,"Bread, Cooking oil 1 L"
+754,Cooking oil 1 L
+755,"Aata 5 kg, Chai patti, Chawal, Cooking oil 1 L"
+756,Biscuit
+757,"Biscuit, Bread, Doodh"
+758,"Bread, Chai patti, Doodh"
+759,Chai patti
+760,"Biscuit, Bread, Namak"
+761,"Bread, Doodh"
+762,Doodh
+763,"Bread, Namak"
+764,Cooking oil 1 L
+765,"Aata 5 kg, Bread, Namak"
+766,"Aata 5 kg, Daal, Namak"
+767,"Biscuit, Cheeni 1 kg, Doodh"
+768,"Chai patti, Cheeni 1 kg"
+769,Cheeni 1 kg
+770,"Biscuit, Chawal, Daal"
+771,"Aata 5 kg, Bread, Cooking oil 1 L, Doodh, Namak"
+772,"Aata 5 kg, Bread, Chawal, Cooking oil 1 L"
+773,"Aata 5 kg, Chawal, Cooking oil 1 L, Namak"
+774,"Aata 5 kg, Cooking oil 1 L"
+775,"Aata 5 kg, Chai patti, Cheeni 1 kg"
+776,"Aata 5 kg, Bread, Cooking oil 1 L"
+777,"Biscuit, Chawal, Cheeni 1 kg"
+778,Chai patti
+779,"Aata 5 kg, Chai patti, Cooking oil 1 L"
+780,Doodh
+781,"Bread, Chai patti, Cheeni 1 kg, Cooking oil 1 L"
+782,"Chai patti, Cooking oil 1 L"
+783,"Chai patti, Cheeni 1 kg"
+784,Doodh
+785,"Bread, Chai patti"
+786,Namak
+787,Chai patti
+788,Bread
+789,Cooking oil 1 L
+790,"Aata 5 kg, Chawal, Cooking oil 1 L, Daal"
+791,"Aata 5 kg, Chawal, Cooking oil 1 L, Daal"
+792,"Chai patti, Cheeni 1 kg, Namak"
+793,"Bread, Doodh"
+794,"Bread, Chai patti, Doodh"
+795,"Biscuit, Chawal, Daal"
+796,"Chawal, Daal"
+797,"Aata 5 kg, Cooking oil 1 L"
+798,"Bread, Cooking oil 1 L, Namak"
+799,"Bread, Doodh, Namak"
+800,"Aata 5 kg, Bread, Chai patti, Cheeni 1 kg, Cooking oil 1 L"
+801,"Bread, Daal, Doodh, Namak"
+802,"Bread, Cheeni 1 kg, Daal"
+803,Biscuit
+804,"Bread, Chai patti, Cheeni 1 kg, Daal"
+805,"Biscuit, Bread, Chai patti, Cheeni 1 kg"
+806,"Cheeni 1 kg, Cooking oil 1 L, Daal"
+807,"Aata 5 kg, Chawal, Namak"
+808,"Chai patti, Cheeni 1 kg"
+809,"Biscuit, Chai patti, Namak"
+810,"Bread, Chai patti, Cheeni 1 kg"
+811,"Biscuit, Cooking oil 1 L, Doodh"
+812,"Chai patti, Cheeni 1 kg, Daal"
+813,"Bread, Cooking oil 1 L, Doodh"
+814,"Chai patti, Chawal, Cheeni 1 kg, Namak"
+815,"Biscuit, Cooking oil 1 L, Namak"
+816,"Aata 5 kg, Cooking oil 1 L"
+817,"Biscuit, Bread, Chai patti, Cheeni 1 kg"
+818,Cooking oil 1 L
+819,"Chawal, Daal, Namak"
+820,"Bread, Chai patti, Cheeni 1 kg"
+821,"Bread, Doodh"
+822,Chawal
+823,"Biscuit, Bread, Cooking oil 1 L"
+824,"Aata 5 kg, Chai patti, Cheeni 1 kg, Namak"
+825,"Bread, Doodh"
+826,Cooking oil 1 L
+827,"Aata 5 kg, Cooking oil 1 L, Namak"
+828,Namak
+829,Chai patti
+830,"Bread, Chai patti, Cheeni 1 kg, Daal"
+831,"Bread, Chai patti, Cheeni 1 kg"
+832,"Biscuit, Daal"
+833,Cheeni 1 kg
+834,"Biscuit, Chai patti, Cheeni 1 kg, Daal"
+835,"Aata 5 kg, Chai patti, Cooking oil 1 L"
+836,"Bread, Chai patti, Cheeni 1 kg, Cooking oil 1 L"
+837,"Biscuit, Chawal"
+838,Aata 5 kg
+839,Daal
+840,"Aata 5 kg, Bread, Chawal, Cooking oil 1 L, Doodh"
+841,"Bread, Chawal, Daal, Doodh"
+842,Chai patti
+843,"Biscuit, Chai patti, Daal"
+844,"Bread, Chai patti, Cheeni 1 kg, Daal, Doodh"
+845,Biscuit
+846,Cheeni 1 kg
+847,"Chai patti, Cheeni 1 kg"
+848,"Chawal, Daal, Namak"
+849,Cooking oil 1 L
+850,Biscuit
+851,"Bread, Chai patti, Doodh"
+852,"Cooking oil 1 L, Doodh"
+853,"Bread, Namak"
+854,Doodh
+855,"Bread, Chawal, Doodh"
+856,"Aata 5 kg, Biscuit, Chawal, Cooking oil 1 L"
+857,"Bread, Chai patti, Cheeni 1 kg"
+858,Cheeni 1 kg
+859,"Chai patti, Cheeni 1 kg, Namak"
+860,Biscuit
+861,"Biscuit, Chai patti, Cheeni 1 kg, Cooking oil 1 L"
+862,Chawal
+863,Namak
+864,"Biscuit, Chawal, Cooking oil 1 L"
+865,"Biscuit, Chai patti, Cooking oil 1 L"
+866,"Chawal, Daal"
+867,"Biscuit, Bread, Chawal, Daal"
+868,"Aata 5 kg, Biscuit, Bread, Cooking oil 1 L"
+869,"Bread, Namak"
+870,"Aata 5 kg, Bread, Daal"
+871,"Aata 5 kg, Cooking oil 1 L, Namak"
+872,Doodh
+873,"Aata 5 kg, Biscuit, Chawal, Daal"
+874,Chawal
+875,"Bread, Chawal, Cooking oil 1 L, Daal"
+876,"Bread, Chawal, Namak"
+877,"Aata 5 kg, Bread, Cooking oil 1 L, Doodh"
+878,"Biscuit, Chai patti"
+879,"Bread, Chawal, Cooking oil 1 L"
+880,"Bread, Chai patti, Cheeni 1 kg, Doodh"
+881,"Chai patti, Cooking oil 1 L, Daal"
+882,"Aata 5 kg, Cooking oil 1 L"
+883,"Biscuit, Chawal, Namak"
+884,"Aata 5 kg, Bread, Cooking oil 1 L, Doodh"
+885,"Chawal, Daal"
+886,"Chawal, Cheeni 1 kg, Doodh"
+887,"Aata 5 kg, Chawal, Cooking oil 1 L"
+888,"Chai patti, Cheeni 1 kg"
+889,Namak
+890,"Chai patti, Cheeni 1 kg"
+891,"Biscuit, Bread, Chai patti"
+892,"Biscuit, Bread, Daal, Doodh"
+893,Biscuit
+894,"Biscuit, Daal, Doodh"
+895,"Biscuit, Chai patti, Cheeni 1 kg"
+896,Chawal
+897,Bread
+898,"Chai patti, Cheeni 1 kg"
+899,Cooking oil 1 L
+900,"Aata 5 kg, Cooking oil 1 L"
+901,"Chai patti, Cooking oil 1 L, Namak"
+902,Biscuit
+903,"Chai patti, Chawal, Daal"
+904,"Aata 5 kg, Doodh"
+905,Doodh
+906,"Biscuit, Chai patti, Cheeni 1 kg, Doodh"
+907,"Chai patti, Daal"
+908,"Aata 5 kg, Bread, Cooking oil 1 L, Doodh"
+909,Biscuit
+910,"Cheeni 1 kg, Daal"
+911,"Aata 5 kg, Chai patti"
+912,"Chai patti, Chawal, Daal, Namak"
+913,Namak
+914,"Chai patti, Chawal, Cheeni 1 kg"
+915,"Aata 5 kg, Cooking oil 1 L, Namak"
+916,"Aata 5 kg, Cooking oil 1 L"
+917,"Chawal, Cooking oil 1 L, Daal, Namak"
+918,"Biscuit, Bread, Daal, Doodh"
+919,"Aata 5 kg, Namak"
+920,"Aata 5 kg, Chawal, Cooking oil 1 L"
+921,Chai patti
+922,"Cooking oil 1 L, Namak"
+923,"Bread, Cheeni 1 kg, Cooking oil 1 L"
+924,"Aata 5 kg, Bread, Cooking oil 1 L"
+925,"Aata 5 kg, Cooking oil 1 L"
+926,"Chawal, Cooking oil 1 L"
+927,"Bread, Chawal, Namak"
+928,"Cooking oil 1 L, Doodh"
+929,Aata 5 kg
+930,"Bread, Chai patti, Cheeni 1 kg"
+931,"Aata 5 kg, Chai patti, Cheeni 1 kg, Cooking oil 1 L"
+932,"Aata 5 kg, Cooking oil 1 L"
+933,"Bread, Chai patti, Doodh"
+934,"Biscuit, Chawal, Cooking oil 1 L"
+935,Namak
+936,Doodh
+937,"Biscuit, Daal"
+938,Namak
+939,Biscuit
+940,Aata 5 kg
+941,"Chawal, Cheeni 1 kg, Daal"
+942,"Biscuit, Cooking oil 1 L"
+943,"Bread, Chai patti, Doodh, Namak"
+944,"Chai patti, Doodh"
+945,"Daal, Namak"
+946,"Aata 5 kg, Bread, Cooking oil 1 L"
+947,Bread
+948,"Aata 5 kg, Bread, Cooking oil 1 L"
+949,Aata 5 kg
+950,"Bread, Cheeni 1 kg, Cooking oil 1 L"
+951,Chai patti
+952,Cooking oil 1 L
+953,"Bread, Chawal, Doodh"
+954,"Chai patti, Cooking oil 1 L, Doodh"
+955,"Bread, Cheeni 1 kg"
+956,"Chai patti, Chawal"
+957,"Aata 5 kg, Cheeni 1 kg, Daal"
+958,Bread
+959,"Chawal, Cooking oil 1 L, Daal"
+960,"Bread, Doodh"
+961,"Cooking oil 1 L, Namak"
+962,"Bread, Doodh"
+963,"Chai patti, Cheeni 1 kg, Namak"
+964,"Aata 5 kg, Namak"
+965,"Aata 5 kg, Biscuit, Cooking oil 1 L"
+966,"Bread, Chai patti, Namak"
+967,"Chai patti, Chawal, Daal, Doodh"
+968,"Bread, Chai patti, Cooking oil 1 L, Doodh"
+969,"Aata 5 kg, Chawal, Cooking oil 1 L"
+970,Chawal
+971,Cooking oil 1 L
+972,"Bread, Cheeni 1 kg, Doodh, Namak"
+973,"Chai patti, Chawal"
+974,"Aata 5 kg, Chai patti, Cooking oil 1 L, Daal"
+975,"Chai patti, Chawal"
+976,"Aata 5 kg, Chawal"
+977,"Cooking oil 1 L, Daal"
+978,"Chawal, Cooking oil 1 L"
+979,"Chai patti, Cheeni 1 kg, Cooking oil 1 L"
+980,"Cooking oil 1 L, Namak"
+981,Daal
+982,"Chai patti, Chawal, Doodh"
+983,Cheeni 1 kg
+984,"Bread, Daal"
+985,"Bread, Doodh"
+986,"Chai patti, Chawal"
+987,"Chawal, Daal"
+988,Doodh
+989,Daal
+990,"Aata 5 kg, Namak"
+991,"Aata 5 kg, Chawal, Cheeni 1 kg"
+992,"Cooking oil 1 L, Namak"
+993,"Chawal, Daal"
+994,"Aata 5 kg, Cooking oil 1 L"
+995,"Chawal, Cooking oil 1 L, Daal"
+996,"Bread, Cooking oil 1 L, Doodh"
+997,"Biscuit, Chai patti, Cheeni 1 kg"
+998,"Aata 5 kg, Chai patti, Cheeni 1 kg, Cooking oil 1 L"
+999,"Aata 5 kg, Biscuit, Cooking oil 1 L, Doodh"
+1000,"Cheeni 1 kg, Namak"
+1001,"Aata 5 kg, Cheeni 1 kg, Cooking oil 1 L"
+1002,"Bread, Doodh"
+1003,"Aata 5 kg, Doodh"
+1004,"Aata 5 kg, Cooking oil 1 L, Doodh"
+1005,"Bread, Cooking oil 1 L"
+1006,"Bread, Chai patti, Chawal, Daal, Doodh"
+1007,Chawal
+1008,"Biscuit, Bread, Cooking oil 1 L"
+1009,Namak
+1010,"Cooking oil 1 L, Doodh"
+1011,"Biscuit, Cooking oil 1 L"
+1012,Chawal
+1013,"Aata 5 kg, Cooking oil 1 L"
+1014,"Aata 5 kg, Bread, Chai patti, Cooking oil 1 L"
+1015,"Aata 5 kg, Chawal, Cheeni 1 kg, Cooking oil 1 L"
+1016,"Aata 5 kg, Biscuit, Cooking oil 1 L, Namak"
+1017,"Chai patti, Chawal, Cheeni 1 kg, Doodh"
+1018,"Chai patti, Cheeni 1 kg"
+1019,Cooking oil 1 L
+1020,Bread
+1021,"Aata 5 kg, Bread, Cooking oil 1 L"
+1022,"Bread, Namak"
+1023,"Biscuit, Chai patti, Namak"
+1024,"Cooking oil 1 L, Daal"
+1025,"Biscuit, Bread, Chai patti, Cheeni 1 kg"
+1026,"Bread, Chai patti"
+1027,"Bread, Namak"
+1028,"Aata 5 kg, Namak"
+1029,Biscuit
+1030,"Aata 5 kg, Chai patti, Cheeni 1 kg"
+1031,"Aata 5 kg, Chai patti, Cooking oil 1 L"
+1032,Chai patti
+1033,"Chai patti, Doodh, Namak"
+1034,"Aata 5 kg, Chai patti, Chawal, Cheeni 1 kg, Cooking oil 1 L"
+1035,Cooking oil 1 L
+1036,Daal
+1037,"Biscuit, Bread"
+1038,"Biscuit, Cooking oil 1 L"
+1039,"Aata 5 kg, Chawal, Cooking oil 1 L, Daal, Namak"
+1040,"Bread, Cheeni 1 kg, Doodh, Namak"
+1041,Namak
+1042,"Bread, Chai patti, Cooking oil 1 L, Doodh"
+1043,"Chawal, Cheeni 1 kg"
+1044,"Chai patti, Chawal, Cheeni 1 kg"
+1045,"Aata 5 kg, Bread, Chai patti, Cooking oil 1 L"
+1046,Doodh
+1047,Chawal
+1048,"Biscuit, Namak"
+1049,"Aata 5 kg, Bread, Chai patti, Cooking oil 1 L, Doodh"
+1050,Cooking oil 1 L
+1051,"Aata 5 kg, Chai patti, Cooking oil 1 L, Doodh"
+1052,"Aata 5 kg, Bread, Namak"
+1053,Chawal
+1054,"Chai patti, Chawal"
+1055,"Bread, Chai patti, Chawal, Cheeni 1 kg, Daal, Doodh"
+1056,"Aata 5 kg, Chai patti, Namak"
+1057,"Bread, Chai patti, Daal"
+1058,Aata 5 kg
+1059,Doodh
+1060,"Chai patti, Cheeni 1 kg, Cooking oil 1 L, Namak"
+1061,Chawal
+1062,Cheeni 1 kg
+1063,"Biscuit, Cooking oil 1 L"
+1064,Cheeni 1 kg
+1065,Doodh
+1066,"Aata 5 kg, Cooking oil 1 L, Daal"
+1067,"Bread, Chai patti, Chawal, Cheeni 1 kg, Doodh"
+1068,"Cooking oil 1 L, Daal"
+1069,Bread
+1070,"Bread, Chai patti"
+1071,"Biscuit, Chawal, Cheeni 1 kg, Daal"
+1072,"Bread, Doodh"
+1073,Chawal
+1074,"Aata 5 kg, Chai patti, Cheeni 1 kg, Cooking oil 1 L, Namak"
+1075,Biscuit
+1076,"Aata 5 kg, Biscuit, Daal"
+1077,Daal
+1078,"Biscuit, Chai patti, Namak"
+1079,"Chai patti, Chawal, Cheeni 1 kg, Cooking oil 1 L"
+1080,"Chai patti, Cooking oil 1 L"
+1081,"Aata 5 kg, Bread, Chai patti, Cooking oil 1 L, Doodh"
+1082,Namak
+1083,Bread
+1084,"Aata 5 kg, Cooking oil 1 L"
+1085,"Biscuit, Chai patti"
+1086,"Aata 5 kg, Cooking oil 1 L"
+1087,"Cheeni 1 kg, Namak"
+1088,Namak
+1089,Biscuit
+1090,"Bread, Chai patti, Cheeni 1 kg"
+1091,"Biscuit, Doodh, Namak"
+1092,Chawal
+1093,"Aata 5 kg, Bread, Cooking oil 1 L, Daal"
+1094,"Bread, Chawal, Namak"
+1095,Namak
+1096,"Chai patti, Namak"
+1097,"Biscuit, Bread, Chai patti, Cheeni 1 kg, Doodh"
+1098,"Biscuit, Chai patti, Chawal"
+1099,"Biscuit, Bread, Daal, Doodh"
+1100,"Chai patti, Cheeni 1 kg"
+1101,"Bread, Chawal, Doodh"
+1102,"Chai patti, Cooking oil 1 L"
+1103,"Bread, Chawal, Cooking oil 1 L, Doodh"
+1104,"Bread, Chawal, Doodh"
+1105,"Chai patti, Cooking oil 1 L, Doodh"
+1106,"Aata 5 kg, Chai patti, Chawal, Cooking oil 1 L"
+1107,"Bread, Chawal, Cheeni 1 kg, Doodh"
+1108,Chawal
+1109,Bread
+1110,Bread
+1111,"Aata 5 kg, Chai patti, Cooking oil 1 L"
+1112,Namak
+1113,"Cheeni 1 kg, Cooking oil 1 L"
+1114,Namak
+1115,Chai patti
+1116,"Chai patti, Cheeni 1 kg"
+1117,"Bread, Chai patti, Cheeni 1 kg"
+1118,"Biscuit, Chawal, Cheeni 1 kg"
+1119,Biscuit
+1120,"Chai patti, Chawal, Cheeni 1 kg"
+1121,"Chai patti, Cheeni 1 kg"
+1122,"Cheeni 1 kg, Namak"
+1123,"Chai patti, Daal"
+1124,"Bread, Daal"
+1125,"Bread, Cheeni 1 kg, Daal, Doodh"
+1126,"Biscuit, Chai patti, Cheeni 1 kg"
+1127,Namak
+1128,Chai patti
+1129,"Biscuit, Bread, Doodh"
+1130,Cooking oil 1 L
+1131,"Bread, Daal, Doodh"
+1132,"Cheeni 1 kg, Cooking oil 1 L"
+1133,"Bread, Daal"
+1134,"Aata 5 kg, Biscuit, Cooking oil 1 L"
+1135,"Chai patti, Cheeni 1 kg"
+1136,"Bread, Cheeni 1 kg, Cooking oil 1 L"
+1137,"Aata 5 kg, Chai patti, Chawal, Cooking oil 1 L, Daal"
+1138,"Bread, Cheeni 1 kg, Doodh"
+1139,"Chawal, Daal"
+1140,"Biscuit, Daal, Namak"
+1141,"Aata 5 kg, Chai patti, Cooking oil 1 L"
+1142,Cooking oil 1 L
+1143,"Chai patti, Cheeni 1 kg, Cooking oil 1 L"
+1144,"Bread, Doodh, Namak"
+1145,"Cooking oil 1 L, Doodh, Namak"
+1146,"Biscuit, Bread, Chai patti, Doodh"
+1147,Namak
+1148,"Bread, Chawal"
+1149,Biscuit
+1150,"Aata 5 kg, Biscuit, Cooking oil 1 L"
+1151,"Chai patti, Cheeni 1 kg, Doodh, Namak"
+1152,"Chai patti, Cheeni 1 kg"
+1153,"Chawal, Daal"
+1154,"Aata 5 kg, Cooking oil 1 L"
+1155,"Bread, Doodh"
+1156,"Biscuit, Bread, Daal"
+1157,Cooking oil 1 L
+1158,Daal
+1159,"Cooking oil 1 L, Daal"
+1160,"Aata 5 kg, Chai patti, Cooking oil 1 L"
+1161,"Aata 5 kg, Cooking oil 1 L"
+1162,"Chai patti, Cheeni 1 kg"
+1163,"Chai patti, Chawal, Cheeni 1 kg, Cooking oil 1 L, Daal"
+1164,"Bread, Daal"
+1165,"Aata 5 kg, Doodh"
+1166,"Aata 5 kg, Bread, Chawal"
+1167,"Aata 5 kg, Doodh"
+1168,"Biscuit, Chai patti, Cheeni 1 kg"
+1169,"Bread, Cooking oil 1 L"
+1170,Biscuit
+1171,"Aata 5 kg, Chawal, Cooking oil 1 L"
+1172,"Chai patti, Cheeni 1 kg"
+1173,"Chai patti, Cheeni 1 kg"
+1174,"Chai patti, Cheeni 1 kg"
+1175,"Chai patti, Cooking oil 1 L, Namak"
+1176,Namak
+1177,"Bread, Chai patti, Cheeni 1 kg, Namak"
+1178,Biscuit
+1179,"Bread, Chawal, Daal, Doodh"
+1180,Bread
+1181,"Aata 5 kg, Cooking oil 1 L"
+1182,"Aata 5 kg, Bread, Chai patti, Cooking oil 1 L"
+1183,Chai patti
+1184,"Aata 5 kg, Daal, Namak"
+1185,Bread
+1186,"Aata 5 kg, Chai patti, Cheeni 1 kg, Cooking oil 1 L"
+1187,Bread
+1188,"Biscuit, Cooking oil 1 L"
+1189,"Chai patti, Chawal, Daal"
+1190,Bread
+1191,Cooking oil 1 L
+1192,"Aata 5 kg, Bread, Chai patti"
+1193,"Chawal, Daal"
+1194,"Bread, Chai patti, Cheeni 1 kg"
+1195,"Chai patti, Chawal, Cheeni 1 kg, Daal"
+1196,"Cooking oil 1 L, Namak"
+1197,Biscuit
+1198,Doodh
+1199,"Chawal, Daal, Namak"
+1200,"Biscuit, Daal"
+1201,"Bread, Chai patti"
+1202,"Bread, Chai patti, Chawal, Daal"
+1203,Chawal
+1204,"Chai patti, Chawal, Cheeni 1 kg, Namak"
+1205,"Cooking oil 1 L, Namak"
+1206,"Aata 5 kg, Chawal"
+1207,Namak
+1208,"Bread, Cooking oil 1 L, Daal"
+1209,"Chai patti, Chawal, Cheeni 1 kg, Daal"
+1210,"Daal, Doodh"
+1211,"Biscuit, Chai patti, Cheeni 1 kg, Namak"
+1212,"Chawal, Daal"
+1213,"Bread, Chai patti"
+1214,"Chawal, Cheeni 1 kg, Namak"
+1215,"Aata 5 kg, Chai patti, Cooking oil 1 L"
+1216,"Chai patti, Cheeni 1 kg, Cooking oil 1 L"
+1217,"Chai patti, Cheeni 1 kg, Cooking oil 1 L"
+1218,"Biscuit, Chai patti, Cheeni 1 kg"
+1219,Bread
+1220,Daal
+1221,Bread
+1222,"Biscuit, Chai patti, Chawal, Cheeni 1 kg, Daal"
+1223,Biscuit
+1224,"Chawal, Doodh"
+1225,Cheeni 1 kg
+1226,Aata 5 kg
+1227,"Bread, Cheeni 1 kg"
+1228,Chawal
+1229,"Chawal, Daal"
+1230,"Bread, Chawal, Doodh"
+1231,"Aata 5 kg, Chawal, Cooking oil 1 L"
+1232,"Aata 5 kg, Daal"
+1233,Biscuit
+1234,Cooking oil 1 L
+1235,Aata 5 kg
+1236,Namak
+1237,"Aata 5 kg, Daal, Namak"
+1238,"Aata 5 kg, Chai patti, Cooking oil 1 L"
+1239,"Aata 5 kg, Biscuit, Daal"
+1240,"Biscuit, Bread, Chawal, Daal"
+1241,"Aata 5 kg, Bread, Cheeni 1 kg"
+1242,"Biscuit, Bread, Namak"
+1243,"Cooking oil 1 L, Doodh"
+1244,Biscuit
+1245,Biscuit
+1246,"Biscuit, Namak"
+1247,"Aata 5 kg, Chai patti, Chawal"
+1248,"Aata 5 kg, Chawal, Cooking oil 1 L, Daal"
+1249,"Aata 5 kg, Biscuit, Cooking oil 1 L, Namak"
+1250,"Biscuit, Chawal"
+1251,"Biscuit, Chai patti, Cheeni 1 kg"
+1252,Chai patti
+1253,"Bread, Daal, Doodh"
+1254,"Bread, Chai patti, Doodh"
+1255,"Aata 5 kg, Chawal, Cooking oil 1 L"
+1256,"Aata 5 kg, Biscuit"
+1257,Chai patti
+1258,Namak
+1259,"Chawal, Daal"
+1260,Cooking oil 1 L
+1261,Doodh
+1262,"Aata 5 kg, Biscuit, Bread, Cooking oil 1 L"
+1263,"Biscuit, Daal"
+1264,"Biscuit, Chai patti, Doodh"
+1265,Aata 5 kg
+1266,Bread
+1267,Chawal
+1268,"Bread, Chai patti, Doodh"
+1269,"Bread, Chai patti"
+1270,"Bread, Chawal, Doodh"
+1271,Chawal
+1272,"Chawal, Daal"
+1273,"Biscuit, Namak"
+1274,"Aata 5 kg, Bread, Chai patti, Cooking oil 1 L"
+1275,"Chawal, Cheeni 1 kg"
+1276,"Cheeni 1 kg, Doodh"
+1277,"Biscuit, Bread, Chawal, Doodh"
+1278,Chai patti
+1279,Cooking oil 1 L
+1280,"Biscuit, Bread, Chai patti"
+1281,"Bread, Chai patti, Doodh"
+1282,Doodh
+1283,"Cooking oil 1 L, Doodh"
+1284,"Aata 5 kg, Chawal, Cooking oil 1 L, Daal"
+1285,Biscuit
+1286,"Bread, Cooking oil 1 L, Doodh"
+1287,Namak
+1288,"Bread, Daal"
+1289,Daal
+1290,Chai patti
+1291,Chai patti
+1292,"Aata 5 kg, Chawal, Cooking oil 1 L"
+1293,Cheeni 1 kg
+1294,Doodh
+1295,"Aata 5 kg, Cooking oil 1 L, Daal"
+1296,"Aata 5 kg, Chai patti"
+1297,Bread
+1298,Bread
+1299,Doodh
+1300,"Biscuit, Bread, Doodh, Namak"
+1301,"Chai patti, Chawal, Cheeni 1 kg, Doodh"
+1302,"Cheeni 1 kg, Doodh"
+1303,"Chawal, Daal"
+1304,"Aata 5 kg, Cooking oil 1 L"
+1305,"Biscuit, Chai patti"
+1306,Cooking oil 1 L
+1307,"Bread, Chawal, Daal, Doodh"
+1308,"Biscuit, Bread, Chawal"
+1309,"Bread, Doodh"
+1310,Chawal
+1311,Chai patti
+1312,"Aata 5 kg, Bread, Chawal, Cooking oil 1 L, Daal"
+1313,"Chawal, Daal, Namak"
+1314,"Chai patti, Chawal, Cheeni 1 kg, Daal, Doodh"
+1315,"Bread, Doodh"
+1316,"Biscuit, Cheeni 1 kg"
+1317,Doodh
+1318,"Aata 5 kg, Chai patti, Cheeni 1 kg, Cooking oil 1 L"
+1319,"Biscuit, Bread, Chawal"
+1320,Chawal
+1321,"Biscuit, Chawal, Cooking oil 1 L"
+1322,"Bread, Chawal, Daal"
+1323,"Aata 5 kg, Chai patti, Cooking oil 1 L"
+1324,"Aata 5 kg, Chai patti, Daal"
+1325,"Cooking oil 1 L, Doodh"
+1326,"Doodh, Namak"
+1327,"Biscuit, Cooking oil 1 L"
+1328,"Chai patti, Chawal, Doodh"
+1329,"Bread, Cooking oil 1 L, Doodh"
+1330,"Aata 5 kg, Biscuit, Chai patti, Cheeni 1 kg"
+1331,"Biscuit, Cooking oil 1 L, Doodh"
+1332,"Bread, Chai patti, Chawal"
+1333,"Aata 5 kg, Bread, Cooking oil 1 L"
+1334,Biscuit
+1335,Chai patti
+1336,Biscuit
+1337,"Aata 5 kg, Bread, Cooking oil 1 L, Doodh"
+1338,"Chawal, Namak"
+1339,Bread
+1340,Daal
+1341,"Bread, Namak"
+1342,"Biscuit, Daal"
+1343,"Aata 5 kg, Biscuit, Cooking oil 1 L"
+1344,"Biscuit, Cheeni 1 kg, Daal"
+1345,"Bread, Doodh"
+1346,Biscuit
+1347,"Biscuit, Chai patti"
+1348,"Chai patti, Chawal, Cheeni 1 kg, Daal"
+1349,"Chai patti, Cheeni 1 kg, Cooking oil 1 L"
+1350,"Chawal, Daal"
+1351,"Chai patti, Cheeni 1 kg"
+1352,Bread
+1353,"Bread, Chai patti, Doodh"
+1354,"Chawal, Cooking oil 1 L"
+1355,"Doodh, Namak"
+1356,"Chai patti, Chawal, Cooking oil 1 L"
+1357,"Biscuit, Bread, Doodh"
+1358,Daal
+1359,"Aata 5 kg, Chawal, Cooking oil 1 L, Daal"
+1360,"Bread, Chawal, Daal"
+1361,Bread
+1362,"Chawal, Cooking oil 1 L, Daal"
+1363,"Aata 5 kg, Bread, Cooking oil 1 L"
+1364,"Chai patti, Cheeni 1 kg, Cooking oil 1 L, Namak"
+1365,"Daal, Namak"
+1366,Daal
+1367,"Aata 5 kg, Bread, Chawal, Cooking oil 1 L"
+1368,"Bread, Doodh"
+1369,"Biscuit, Bread, Doodh"
+1370,"Cooking oil 1 L, Doodh"
+1371,Aata 5 kg
+1372,"Biscuit, Chai patti, Cheeni 1 kg"
+1373,"Bread, Chai patti, Cheeni 1 kg, Cooking oil 1 L"
+1374,Cooking oil 1 L
+1375,Doodh
+1376,"Biscuit, Bread, Chai patti"
+1377,Chai patti
+1378,"Biscuit, Chai patti, Cheeni 1 kg, Cooking oil 1 L"
+1379,Biscuit
+1380,"Chai patti, Cheeni 1 kg"
+1381,"Cooking oil 1 L, Daal"
+1382,"Biscuit, Bread, Doodh"
+1383,Namak
+1384,"Bread, Chawal, Doodh"
+1385,"Aata 5 kg, Chawal"
+1386,"Aata 5 kg, Bread, Chawal, Cooking oil 1 L, Daal"
+1387,"Chai patti, Chawal"
+1388,"Biscuit, Cooking oil 1 L, Doodh"
+1389,Namak
+1390,"Chawal, Cooking oil 1 L"
+1391,"Chai patti, Cooking oil 1 L, Daal"
+1392,Bread
+1393,"Bread, Chai patti"
+1394,"Aata 5 kg, Biscuit"
+1395,"Aata 5 kg, Bread, Cooking oil 1 L, Doodh"
+1396,Doodh
+1397,Cooking oil 1 L
+1398,"Chai patti, Cheeni 1 kg, Daal"
+1399,Cooking oil 1 L
+1400,"Aata 5 kg, Chai patti, Cheeni 1 kg, Cooking oil 1 L"
+1401,"Aata 5 kg, Chawal, Cooking oil 1 L"
+1402,"Biscuit, Chai patti, Chawal"
+1403,"Biscuit, Chai patti, Namak"
+1404,"Chai patti, Chawal, Cheeni 1 kg, Namak"
+1405,"Daal, Namak"
+1406,"Chai patti, Cheeni 1 kg"
+1407,Biscuit
+1408,Biscuit
+1409,"Bread, Chai patti, Cheeni 1 kg, Namak"
+1410,"Chawal, Daal"
+1411,"Bread, Chai patti, Cheeni 1 kg, Doodh"
+1412,Chai patti
+1413,"Cooking oil 1 L, Namak"
+1414,"Aata 5 kg, Chai patti, Chawal, Cooking oil 1 L, Daal"
+1415,"Chai patti, Daal"
+1416,"Chai patti, Cheeni 1 kg, Cooking oil 1 L"
+1417,"Bread, Doodh"
+1418,"Chai patti, Cheeni 1 kg"
+1419,Aata 5 kg
+1420,"Biscuit, Namak"
+1421,"Bread, Chawal"
+1422,"Biscuit, Bread, Chai patti, Cheeni 1 kg, Doodh"
+1423,"Biscuit, Bread, Chai patti, Doodh"
+1424,"Bread, Daal, Doodh"
+1425,"Biscuit, Bread, Chai patti"
+1426,"Bread, Doodh"
+1427,Biscuit
+1428,"Aata 5 kg, Chai patti, Cheeni 1 kg, Cooking oil 1 L"
+1429,"Bread, Chai patti, Cheeni 1 kg, Namak"
+1430,"Biscuit, Bread, Chai patti"
+1431,"Biscuit, Daal, Doodh"
+1432,"Bread, Namak"
+1433,Bread
+1434,"Biscuit, Chai patti, Cooking oil 1 L"
+1435,Bread
+1436,"Bread, Doodh, Namak"
+1437,Namak
+1438,"Aata 5 kg, Bread, Chawal"
+1439,"Aata 5 kg, Bread, Cooking oil 1 L, Doodh"
+1440,Chawal
+1441,"Chai patti, Namak"
+1442,Cooking oil 1 L
+1443,"Aata 5 kg, Chawal, Daal"
+1444,Biscuit
+1445,Bread
+1446,"Aata 5 kg, Chawal"
+1447,"Aata 5 kg, Chai patti, Cooking oil 1 L"
+1448,"Chawal, Doodh"
+1449,"Bread, Chai patti, Chawal, Daal"
+1450,"Biscuit, Chai patti, Cheeni 1 kg"
+1451,"Chai patti, Cheeni 1 kg, Cooking oil 1 L"
+1452,Bread
+1453,"Biscuit, Bread, Doodh"
+1454,"Aata 5 kg, Cooking oil 1 L, Namak"
+1455,"Chawal, Daal"
+1456,"Aata 5 kg, Biscuit, Chai patti"
+1457,"Biscuit, Chai patti"
+1458,Bread
+1459,Cooking oil 1 L
+1460,Daal
+1461,"Aata 5 kg, Namak"
+1462,"Aata 5 kg, Cooking oil 1 L"
+1463,"Chawal, Cheeni 1 kg, Namak"
+1464,"Aata 5 kg, Bread"
+1465,"Biscuit, Chawal, Cooking oil 1 L, Daal"
+1466,"Aata 5 kg, Bread, Cooking oil 1 L, Namak"
+1467,"Aata 5 kg, Biscuit, Chawal, Cooking oil 1 L"
+1468,"Daal, Namak"
+1469,"Bread, Chawal, Cooking oil 1 L"
+1470,"Chawal, Daal"
+1471,Cooking oil 1 L
+1472,Cooking oil 1 L
+1473,"Chai patti, Cheeni 1 kg"
+1474,"Chai patti, Chawal, Cooking oil 1 L"
+1475,Cooking oil 1 L
+1476,"Bread, Chai patti, Cheeni 1 kg, Namak"
+1477,"Chai patti, Cheeni 1 kg"
+1478,"Aata 5 kg, Bread, Chai patti, Cheeni 1 kg, Cooking oil 1 L"
+1479,"Aata 5 kg, Chawal, Cooking oil 1 L"
+1480,"Chai patti, Cheeni 1 kg, Namak"
+1481,Doodh
+1482,"Bread, Cooking oil 1 L, Doodh"
+1483,"Chawal, Daal"
+1484,"Aata 5 kg, Chai patti, Cheeni 1 kg, Namak"
+1485,Chawal
+1486,Biscuit
+1487,Doodh
+1488,Cooking oil 1 L
+1489,"Biscuit, Cooking oil 1 L"
+1490,"Chawal, Cooking oil 1 L, Daal, Namak"
+1491,"Aata 5 kg, Bread, Cooking oil 1 L"
+1492,"Biscuit, Chai patti, Cheeni 1 kg"
+1493,"Bread, Chai patti, Cheeni 1 kg, Doodh"
+1494,"Cooking oil 1 L, Doodh, Namak"
+1495,"Biscuit, Chai patti, Namak"
+1496,Namak
+1497,"Chawal, Cheeni 1 kg, Daal, Namak"
+1498,"Aata 5 kg, Biscuit, Chai patti, Cheeni 1 kg, Cooking oil 1 L"
+1499,"Aata 5 kg, Cooking oil 1 L"
+1500,"Chai patti, Cheeni 1 kg, Cooking oil 1 L"
+1501,"Chai patti, Cheeni 1 kg"
+1502,"Bread, Chai patti"
+1503,"Aata 5 kg, Chai patti, Doodh"
+1504,"Chai patti, Cooking oil 1 L, Namak"
+1505,"Chawal, Cheeni 1 kg, Daal"
+1506,"Aata 5 kg, Chai patti"
+1507,"Aata 5 kg, Daal"
+1508,"Aata 5 kg, Cooking oil 1 L"
+1509,"Aata 5 kg, Chawal, Daal"
+1510,"Chai patti, Cooking oil 1 L, Namak"
+1511,Chai patti
+1512,Chai patti
+1513,"Aata 5 kg, Chai patti, Cheeni 1 kg, Cooking oil 1 L"
+1514,"Aata 5 kg, Cooking oil 1 L"
+1515,"Chawal, Namak"
+1516,"Cooking oil 1 L, Doodh"
+1517,"Aata 5 kg, Biscuit, Doodh"
+1518,"Aata 5 kg, Namak"
+1519,"Chai patti, Chawal, Cheeni 1 kg, Daal, Doodh"
+1520,"Biscuit, Chawal, Daal"
+1521,"Chawal, Daal"
+1522,Namak
+1523,"Biscuit, Chai patti, Namak"
+1524,"Biscuit, Namak"
+1525,"Chai patti, Cheeni 1 kg"
+1526,"Chai patti, Cheeni 1 kg"
+1527,"Aata 5 kg, Chawal, Cooking oil 1 L"
+1528,Cooking oil 1 L
+1529,"Aata 5 kg, Chawal, Daal, Doodh"
+1530,"Biscuit, Chai patti, Cheeni 1 kg"
+1531,"Chawal, Cheeni 1 kg, Daal"
+1532,"Cheeni 1 kg, Daal, Doodh"
+1533,"Bread, Cooking oil 1 L, Namak"
+1534,"Chawal, Daal"
+1535,"Chai patti, Cooking oil 1 L, Namak"
+1536,Chawal
+1537,"Bread, Chawal, Doodh"
+1538,"Bread, Namak"
+1539,"Bread, Chai patti, Cheeni 1 kg, Namak"
+1540,"Chai patti, Chawal, Cheeni 1 kg, Cooking oil 1 L"
+1541,Chai patti
+1542,"Aata 5 kg, Cheeni 1 kg, Doodh"
+1543,"Aata 5 kg, Bread, Cooking oil 1 L, Namak"
+1544,"Chai patti, Cheeni 1 kg, Cooking oil 1 L, Namak"
+1545,"Aata 5 kg, Bread, Chawal"
+1546,"Chai patti, Cooking oil 1 L, Daal"
+1547,"Chai patti, Cooking oil 1 L, Namak"
+1548,"Aata 5 kg, Bread, Chai patti, Cooking oil 1 L"
+1549,"Bread, Chai patti, Cheeni 1 kg, Cooking oil 1 L"
+1550,Chai patti
+1551,"Chawal, Daal"
+1552,"Chai patti, Cheeni 1 kg"
+1553,"Biscuit, Doodh, Namak"
+1554,"Cooking oil 1 L, Namak"
+1555,"Chai patti, Namak"
+1556,Cooking oil 1 L
+1557,"Biscuit, Chai patti"
+1558,Cooking oil 1 L
+1559,"Chawal, Daal"
+1560,"Bread, Daal"
+1561,"Chai patti, Namak"
+1562,"Biscuit, Chawal, Daal"
+1563,"Bread, Cooking oil 1 L, Namak"
+1564,"Biscuit, Bread"
+1565,"Aata 5 kg, Bread, Chai patti"
+1566,Chai patti
+1567,"Biscuit, Doodh"
+1568,"Biscuit, Bread, Chai patti, Cheeni 1 kg, Doodh"
+1569,"Cooking oil 1 L, Doodh"
+1570,Bread
+1571,"Chai patti, Cooking oil 1 L"
+1572,"Bread, Doodh"
+1573,"Biscuit, Bread, Chawal, Doodh"
+1574,"Aata 5 kg, Chai patti, Cheeni 1 kg, Cooking oil 1 L"
+1575,"Aata 5 kg, Cooking oil 1 L, Doodh"
+1576,"Chai patti, Chawal, Cooking oil 1 L"
+1577,"Aata 5 kg, Biscuit, Bread, Cooking oil 1 L"
+1578,Namak
+1579,"Daal, Namak"
+1580,Cooking oil 1 L
+1581,Bread
+1582,"Chai patti, Cooking oil 1 L, Daal"
+1583,"Aata 5 kg, Bread, Cooking oil 1 L"
+1584,"Chai patti, Namak"
+1585,"Bread, Chai patti"
+1586,"Bread, Chawal, Doodh, Namak"
+1587,"Chawal, Daal"
+1588,"Bread, Chai patti, Chawal, Daal"
+1589,"Aata 5 kg, Chawal, Cooking oil 1 L"
+1590,"Biscuit, Chawal, Cooking oil 1 L"
+1591,"Chawal, Daal"
+1592,Chai patti
+1593,"Cooking oil 1 L, Daal, Doodh"
+1594,"Bread, Chai patti, Cheeni 1 kg, Doodh, Namak"
+1595,Namak
+1596,Chawal
+1597,"Chai patti, Cheeni 1 kg, Daal"
+1598,Chai patti
+1599,"Bread, Chawal"
+1600,"Bread, Chai patti, Chawal"
+1601,"Aata 5 kg, Chawal, Cooking oil 1 L"
+1602,"Bread, Chai patti, Doodh"
+1603,"Bread, Chawal, Cooking oil 1 L, Doodh"
+1604,"Biscuit, Bread"
+1605,"Bread, Chawal, Daal"
+1606,"Chawal, Cooking oil 1 L, Doodh"
+1607,"Bread, Daal, Doodh"
+1608,"Chai patti, Cheeni 1 kg"
+1609,"Biscuit, Chawal"
+1610,Bread
+1611,"Biscuit, Chai patti, Cheeni 1 kg"
+1612,Bread
+1613,"Bread, Chawal, Doodh"
+1614,Chawal
+1615,"Biscuit, Doodh"
+1616,"Chai patti, Cheeni 1 kg"
+1617,"Chai patti, Doodh"
+1618,"Bread, Daal"
+1619,"Biscuit, Namak"
+1620,Doodh
+1621,Chai patti
+1622,"Biscuit, Cooking oil 1 L"
+1623,"Chai patti, Cheeni 1 kg"
+1624,"Aata 5 kg, Bread, Cooking oil 1 L, Namak"
+1625,"Bread, Doodh, Namak"
+1626,"Aata 5 kg, Chai patti, Chawal, Cheeni 1 kg"
+1627,"Biscuit, Daal, Namak"
+1628,Cooking oil 1 L
+1629,"Cheeni 1 kg, Namak"
+1630,"Aata 5 kg, Chai patti, Chawal, Cooking oil 1 L"
+1631,"Biscuit, Chai patti"
+1632,"Biscuit, Bread, Chai patti"
+1633,Bread
+1634,"Bread, Cooking oil 1 L"
+1635,"Bread, Namak"
+1636,"Chawal, Daal"
+1637,"Biscuit, Chai patti, Daal"
+1638,"Bread, Chai patti, Cheeni 1 kg, Doodh"
+1639,"Cooking oil 1 L, Doodh"
+1640,"Aata 5 kg, Cooking oil 1 L, Daal"
+1641,"Biscuit, Cooking oil 1 L, Namak"
+1642,"Bread, Cooking oil 1 L, Doodh"
+1643,"Biscuit, Chai patti"
+1644,"Bread, Chai patti, Doodh"
+1645,"Bread, Chawal, Doodh"
+1646,"Bread, Chai patti, Chawal, Cheeni 1 kg, Daal, Doodh"
+1647,"Aata 5 kg, Cooking oil 1 L"
+1648,"Cooking oil 1 L, Doodh"
+1649,"Bread, Doodh"
+1650,"Bread, Chai patti, Namak"
+1651,"Chai patti, Chawal, Daal"
+1652,"Bread, Daal, Namak"
+1653,"Chai patti, Doodh"
+1654,"Aata 5 kg, Chai patti"
+1655,Aata 5 kg
+1656,"Bread, Doodh, Namak"
+1657,"Biscuit, Bread, Doodh"
+1658,"Chawal, Daal"
+1659,Chai patti
+1660,"Chai patti, Chawal"
+1661,"Biscuit, Daal, Namak"
+1662,"Chawal, Daal"
+1663,"Bread, Doodh"
+1664,"Biscuit, Chawal"
+1665,"Aata 5 kg, Cooking oil 1 L"
+1666,"Chawal, Daal"
+1667,"Aata 5 kg, Cooking oil 1 L, Daal"
+1668,"Aata 5 kg, Biscuit, Chawal, Cooking oil 1 L, Daal"
+1669,Chai patti
+1670,"Bread, Chai patti, Chawal, Cheeni 1 kg, Doodh"
+1671,"Aata 5 kg, Chawal"
+1672,"Aata 5 kg, Cooking oil 1 L, Namak"
+1673,"Bread, Cooking oil 1 L, Doodh"
+1674,"Aata 5 kg, Chai patti, Cooking oil 1 L"
+1675,"Aata 5 kg, Cheeni 1 kg, Cooking oil 1 L, Daal"
+1676,"Biscuit, Bread, Chai patti"
+1677,Bread
+1678,"Doodh, Namak"
+1679,"Chai patti, Cheeni 1 kg, Cooking oil 1 L"
+1680,"Chai patti, Cheeni 1 kg"
+1681,"Bread, Cooking oil 1 L, Doodh"
+1682,"Bread, Cooking oil 1 L"
+1683,"Biscuit, Chawal"
+1684,"Bread, Chai patti, Cooking oil 1 L, Doodh"
+1685,"Chai patti, Chawal, Cooking oil 1 L"
+1686,"Aata 5 kg, Namak"
+1687,Cooking oil 1 L
+1688,"Aata 5 kg, Biscuit, Cooking oil 1 L, Namak"
+1689,"Aata 5 kg, Cooking oil 1 L, Daal, Doodh"
+1690,Bread
+1691,"Biscuit, Chai patti, Cheeni 1 kg"
+1692,"Aata 5 kg, Biscuit, Chai patti, Cheeni 1 kg"
+1693,"Daal, Doodh"
+1694,"Biscuit, Namak"
+1695,Bread
+1696,"Bread, Chai patti, Cooking oil 1 L"
+1697,"Aata 5 kg, Cooking oil 1 L, Namak"
+1698,"Aata 5 kg, Bread, Chawal, Cooking oil 1 L"
+1699,"Aata 5 kg, Chawal, Daal"
+1700,"Bread, Doodh"
+1701,Aata 5 kg
+1702,"Aata 5 kg, Chai patti, Cheeni 1 kg, Cooking oil 1 L"
+1703,Cooking oil 1 L
+1704,Daal
+1705,"Chawal, Daal, Namak"
+1706,Doodh
+1707,"Aata 5 kg, Cooking oil 1 L, Namak"
+1708,"Bread, Cooking oil 1 L"
+1709,"Aata 5 kg, Bread, Cooking oil 1 L, Doodh"
+1710,"Chai patti, Chawal, Cooking oil 1 L"
+1711,Daal
+1712,Bread
+1713,"Chai patti, Chawal, Cheeni 1 kg, Daal"
+1714,Namak
+1715,"Bread, Chawal, Daal"
+1716,Bread
+1717,Bread
+1718,"Biscuit, Chai patti"
+1719,"Chai patti, Chawal"
+1720,Doodh
+1721,Namak
+1722,Chai patti
+1723,"Biscuit, Chai patti, Cheeni 1 kg"
+1724,"Chai patti, Cheeni 1 kg, Cooking oil 1 L"
+1725,Namak
+1726,Doodh
+1727,"Chai patti, Cooking oil 1 L, Namak"
+1728,"Biscuit, Doodh"
+1729,"Bread, Cooking oil 1 L"
+1730,"Daal, Doodh"
+1731,"Chai patti, Chawal, Cooking oil 1 L, Daal"
+1732,"Biscuit, Chai patti"
+1733,"Aata 5 kg, Biscuit, Bread"
+1734,"Chawal, Cheeni 1 kg, Daal, Namak"
+1735,"Aata 5 kg, Biscuit, Bread, Doodh"
+1736,Doodh
+1737,"Biscuit, Chawal"
+1738,"Bread, Cooking oil 1 L, Doodh"
+1739,Chawal
+1740,"Aata 5 kg, Bread, Namak"
+1741,"Chai patti, Chawal"
+1742,"Aata 5 kg, Cooking oil 1 L"
+1743,"Bread, Chawal, Namak"
+1744,"Chai patti, Daal"
+1745,"Aata 5 kg, Cooking oil 1 L"
+1746,"Chai patti, Chawal"
+1747,"Chawal, Daal"
+1748,"Aata 5 kg, Chai patti, Cooking oil 1 L"
+1749,"Daal, Namak"
+1750,Doodh
+1751,"Chai patti, Chawal"
+1752,"Cooking oil 1 L, Daal, Namak"
+1753,"Cheeni 1 kg, Doodh"
+1754,"Chawal, Cheeni 1 kg"
+1755,"Cooking oil 1 L, Daal, Namak"
+1756,"Bread, Doodh, Namak"
+1757,"Bread, Chai patti, Namak"
+1758,Bread
+1759,"Bread, Chai patti, Cooking oil 1 L, Doodh"
+1760,"Biscuit, Bread, Doodh"
+1761,Bread
+1762,Bread
+1763,"Chai patti, Chawal, Cheeni 1 kg, Daal"
+1764,Bread
+1765,"Cooking oil 1 L, Daal, Namak"
+1766,"Chai patti, Chawal"
+1767,Biscuit
+1768,Biscuit
+1769,"Bread, Chai patti, Cooking oil 1 L"
+1770,Bread
+1771,Bread
+1772,"Biscuit, Cooking oil 1 L"
+1773,Biscuit
+1774,Chai patti
+1775,"Bread, Cheeni 1 kg"
+1776,"Bread, Chawal, Daal"
+1777,"Aata 5 kg, Chai patti, Namak"
+1778,"Chai patti, Cooking oil 1 L"
+1779,Chawal
+1780,"Biscuit, Chai patti"
+1781,"Bread, Daal"
+1782,"Aata 5 kg, Chawal, Cooking oil 1 L"
+1783,Doodh
+1784,"Chai patti, Cheeni 1 kg, Doodh"
+1785,"Biscuit, Bread, Cooking oil 1 L"
+1786,"Aata 5 kg, Chawal"
+1787,"Chawal, Daal"
+1788,"Bread, Chawal, Doodh"
+1789,Cheeni 1 kg
+1790,"Chai patti, Cheeni 1 kg"
+1791,"Chawal, Daal"
+1792,"Chawal, Namak"
+1793,"Biscuit, Chawal"
+1794,"Bread, Doodh"
+1795,Bread
+1796,"Aata 5 kg, Bread"
+1797,"Bread, Doodh, Namak"
+1798,"Biscuit, Namak"
+1799,"Aata 5 kg, Bread, Cooking oil 1 L"
+1800,"Chai patti, Cheeni 1 kg, Doodh"
+1801,"Chai patti, Cheeni 1 kg, Cooking oil 1 L"
+1802,"Bread, Chai patti, Doodh"
+1803,"Aata 5 kg, Bread, Chai patti, Cheeni 1 kg, Cooking oil 1 L"
+1804,"Bread, Doodh"
+1805,"Daal, Namak"
+1806,"Biscuit, Chai patti"
+1807,"Chai patti, Chawal, Cooking oil 1 L"
+1808,"Biscuit, Bread"
+1809,"Aata 5 kg, Chai patti, Chawal, Cheeni 1 kg"
+1810,"Aata 5 kg, Bread, Chawal, Cooking oil 1 L, Doodh"
+1811,Biscuit
+1812,Cooking oil 1 L
+1813,Daal
+1814,"Biscuit, Chawal"
+1815,Cooking oil 1 L
+1816,"Bread, Chawal, Cheeni 1 kg, Daal, Doodh"
+1817,"Biscuit, Bread, Cooking oil 1 L, Doodh"
+1818,"Chawal, Cooking oil 1 L"
+1819,"Cheeni 1 kg, Namak"
+1820,Daal
+1821,"Bread, Chai patti, Cheeni 1 kg, Cooking oil 1 L"
+1822,Aata 5 kg
+1823,"Aata 5 kg, Chai patti, Cheeni 1 kg, Cooking oil 1 L"
+1824,"Chai patti, Namak"
+1825,"Chai patti, Cooking oil 1 L, Doodh"
+1826,"Aata 5 kg, Chai patti, Cheeni 1 kg, Namak"
+1827,"Aata 5 kg, Cheeni 1 kg, Cooking oil 1 L"
+1828,Namak
+1829,Namak
+1830,"Bread, Cooking oil 1 L, Namak"
+1831,"Chawal, Daal"
+1832,"Bread, Cooking oil 1 L, Doodh"
+1833,"Bread, Cooking oil 1 L, Doodh"
+1834,Bread
+1835,"Aata 5 kg, Biscuit, Chawal, Cooking oil 1 L"
+1836,"Bread, Cooking oil 1 L"
+1837,"Bread, Doodh"
+1838,"Chawal, Cooking oil 1 L, Doodh"
+1839,"Chai patti, Chawal, Cheeni 1 kg, Daal"
+1840,Cooking oil 1 L
+1841,"Aata 5 kg, Cooking oil 1 L, Daal, Namak"
+1842,"Chai patti, Cheeni 1 kg"
+1843,"Aata 5 kg, Biscuit, Namak"
+1844,"Chawal, Daal"
+1845,Daal
+1846,Biscuit
+1847,"Biscuit, Bread, Doodh"
+1848,"Bread, Chai patti, Chawal, Daal, Doodh"
+1849,"Biscuit, Cheeni 1 kg"
+1850,"Chai patti, Cheeni 1 kg"
+1851,"Bread, Chawal, Doodh"
+1852,"Aata 5 kg, Cooking oil 1 L"
+1853,Bread
+1854,"Bread, Chai patti, Cheeni 1 kg"
+1855,"Bread, Chai patti, Cheeni 1 kg"
+1856,"Aata 5 kg, Chai patti, Cheeni 1 kg, Cooking oil 1 L"
+1857,"Chai patti, Cheeni 1 kg"
+1858,Doodh
+1859,Biscuit
+1860,"Aata 5 kg, Cooking oil 1 L"
+1861,"Chawal, Cooking oil 1 L, Daal, Namak"
+1862,"Biscuit, Bread, Cooking oil 1 L"
+1863,"Bread, Chai patti, Cheeni 1 kg, Doodh"
+1864,Cooking oil 1 L
+1865,"Chai patti, Cooking oil 1 L"
+1866,"Aata 5 kg, Chai patti, Cheeni 1 kg, Daal"
+1867,"Biscuit, Chawal"
+1868,"Bread, Namak"
+1869,"Biscuit, Chai patti"
+1870,Cooking oil 1 L
+1871,"Chai patti, Namak"
+1872,"Cheeni 1 kg, Doodh, Namak"
+1873,Aata 5 kg
+1874,"Chawal, Cooking oil 1 L"
+1875,"Biscuit, Bread, Daal"
+1876,"Chai patti, Cooking oil 1 L, Daal"
+1877,Bread
+1878,"Bread, Chai patti, Chawal"
+1879,"Chai patti, Chawal, Cheeni 1 kg"
+1880,"Chawal, Cooking oil 1 L"
+1881,"Aata 5 kg, Cooking oil 1 L"
+1882,"Chawal, Cooking oil 1 L, Daal, Namak"
+1883,"Bread, Doodh"
+1884,"Aata 5 kg, Chai patti, Cheeni 1 kg, Cooking oil 1 L, Daal"
+1885,Biscuit
+1886,"Biscuit, Bread, Doodh"
+1887,"Biscuit, Bread"
+1888,"Bread, Chawal, Daal, Doodh, Namak"
+1889,Biscuit
+1890,"Aata 5 kg, Cooking oil 1 L"
+1891,"Chawal, Cheeni 1 kg"
+1892,"Bread, Chai patti, Cheeni 1 kg"
+1893,"Aata 5 kg, Biscuit, Cooking oil 1 L, Doodh"
+1894,Chawal
+1895,"Bread, Doodh"
+1896,"Bread, Doodh"
+1897,"Bread, Cooking oil 1 L, Doodh, Namak"
+1898,"Chai patti, Cheeni 1 kg, Cooking oil 1 L, Namak"
+1899,"Cheeni 1 kg, Daal"
+1900,"Aata 5 kg, Biscuit, Chai patti"
+1901,"Chawal, Cooking oil 1 L"
+1902,Biscuit
+1903,"Bread, Cooking oil 1 L"
+1904,"Bread, Doodh"
+1905,"Chai patti, Cheeni 1 kg"
+1906,"Aata 5 kg, Chawal, Cooking oil 1 L, Namak"
+1907,"Chai patti, Chawal, Cheeni 1 kg"
+1908,"Aata 5 kg, Chai patti, Cooking oil 1 L"
+1909,"Chai patti, Cheeni 1 kg, Cooking oil 1 L"
+1910,Doodh
+1911,Doodh
+1912,Doodh
+1913,"Chai patti, Daal, Namak"
+1914,"Chai patti, Cheeni 1 kg"
+1915,Biscuit
+1916,Cooking oil 1 L
+1917,"Bread, Namak"
+1918,"Aata 5 kg, Cooking oil 1 L"
+1919,"Biscuit, Bread"
+1920,Bread
+1921,"Chai patti, Chawal, Cheeni 1 kg, Daal"
+1922,"Bread, Chawal"
+1923,Cooking oil 1 L
+1924,"Chawal, Cooking oil 1 L, Daal"
+1925,"Aata 5 kg, Chai patti, Namak"
+1926,"Bread, Chai patti, Cooking oil 1 L, Doodh"
+1927,"Chai patti, Cheeni 1 kg"
+1928,Bread
+1929,"Aata 5 kg, Bread, Cooking oil 1 L, Namak"
+1930,"Chai patti, Chawal, Daal"
+1931,"Chai patti, Namak"
+1932,Bread
+1933,Aata 5 kg
+1934,Aata 5 kg
+1935,Cheeni 1 kg
+1936,"Chai patti, Cheeni 1 kg"
+1937,Chai patti
+1938,"Chai patti, Chawal"
+1939,Chawal
+1940,Biscuit
+1941,"Biscuit, Bread, Doodh"
+1942,"Aata 5 kg, Biscuit, Cooking oil 1 L"
+1943,"Daal, Namak"
+1944,"Aata 5 kg, Chai patti"
+1945,"Biscuit, Chai patti"
+1946,"Biscuit, Chawal, Daal"
+1947,"Bread, Cheeni 1 kg, Cooking oil 1 L, Doodh"
+1948,"Aata 5 kg, Chai patti, Chawal, Cheeni 1 kg, Daal"
+1949,"Chai patti, Cheeni 1 kg, Cooking oil 1 L"
+1950,"Chawal, Cooking oil 1 L, Daal"
+1951,"Chai patti, Cheeni 1 kg"
+1952,"Bread, Cheeni 1 kg, Doodh, Namak"
+1953,"Bread, Chawal, Daal"
+1954,"Chawal, Cooking oil 1 L, Doodh"
+1955,"Biscuit, Bread, Doodh"
+1956,"Chai patti, Cheeni 1 kg"
+1957,"Biscuit, Chai patti, Cooking oil 1 L"
+1958,"Bread, Cooking oil 1 L"
+1959,"Bread, Chai patti, Cheeni 1 kg"
+1960,"Chai patti, Cooking oil 1 L, Daal"
+1961,"Aata 5 kg, Cooking oil 1 L"
+1962,"Bread, Chai patti, Cheeni 1 kg, Doodh"
+1963,"Chai patti, Chawal, Daal"
+1964,"Bread, Doodh"
+1965,"Chawal, Cheeni 1 kg, Daal"
+1966,Chai patti
+1967,Biscuit
+1968,"Bread, Daal, Namak"
+1969,"Bread, Doodh, Namak"
+1970,"Chawal, Daal"
+1971,"Biscuit, Chai patti, Cheeni 1 kg, Namak"
+1972,"Chai patti, Cheeni 1 kg, Cooking oil 1 L"
+1973,Biscuit
+1974,"Aata 5 kg, Biscuit, Chawal, Cooking oil 1 L, Daal"
+1975,Bread
+1976,"Chai patti, Doodh"
+1977,"Bread, Cooking oil 1 L, Doodh"
+1978,Biscuit
+1979,Bread
+1980,"Bread, Cheeni 1 kg, Doodh"
+1981,"Cooking oil 1 L, Namak"
+1982,"Chai patti, Cooking oil 1 L, Namak"
+1983,"Chai patti, Chawal, Cheeni 1 kg, Cooking oil 1 L, Daal"
+1984,Biscuit
+1985,"Daal, Doodh"
+1986,"Bread, Cooking oil 1 L"
+1987,"Chawal, Cooking oil 1 L, Daal"
+1988,"Bread, Doodh"
+1989,"Aata 5 kg, Biscuit, Bread"
+1990,"Biscuit, Chai patti, Cheeni 1 kg"
+1991,"Aata 5 kg, Chai patti, Chawal, Cheeni 1 kg, Cooking oil 1 L"
+1992,"Cheeni 1 kg, Doodh"
+1993,"Chai patti, Cheeni 1 kg, Cooking oil 1 L"
+1994,"Bread, Doodh"
+1995,"Chawal, Daal"
+1996,"Cooking oil 1 L, Namak"
+1997,Aata 5 kg
+1998,"Aata 5 kg, Chai patti, Cheeni 1 kg, Namak"
+1999,"Chawal, Daal"
+2000,"Aata 5 kg, Bread, Chawal, Cooking oil 1 L"
+2001,"Biscuit, Bread, Doodh"
+2002,"Bread, Chai patti, Cheeni 1 kg"
+2003,"Bread, Chai patti, Doodh"
+2004,Cooking oil 1 L
+2005,Bread
+2006,Chawal
+2007,"Chai patti, Chawal, Cheeni 1 kg"
+2008,"Chai patti, Chawal, Cooking oil 1 L, Daal"
+2009,Chai patti
+2010,"Aata 5 kg, Chai patti, Chawal, Cooking oil 1 L"
+2011,"Biscuit, Doodh"
+2012,"Biscuit, Chai patti, Chawal, Daal"
+2013,"Bread, Chai patti, Cheeni 1 kg, Doodh"
+2014,"Cooking oil 1 L, Doodh, Namak"
+2015,"Biscuit, Chawal, Daal, Namak"
+2016,"Aata 5 kg, Bread, Doodh"
+2017,"Aata 5 kg, Bread, Chawal, Doodh"
+2018,"Chai patti, Chawal, Cooking oil 1 L, Daal"
+2019,"Chai patti, Cheeni 1 kg, Cooking oil 1 L"
+2020,Cooking oil 1 L
+2021,Chai patti
+2022,Cooking oil 1 L
+2023,"Chai patti, Chawal"
+2024,"Bread, Doodh"
+2025,"Chawal, Daal, Namak"
+2026,"Chai patti, Chawal, Cheeni 1 kg"
+2027,"Biscuit, Cooking oil 1 L, Daal"
+2028,"Biscuit, Chawal"
+2029,"Biscuit, Cooking oil 1 L"
+2030,"Aata 5 kg, Biscuit, Bread, Cooking oil 1 L, Doodh"
+2031,"Bread, Chawal, Doodh"
+2032,"Chai patti, Chawal, Cheeni 1 kg, Daal"
+2033,"Biscuit, Chawal, Daal, Namak"
+2034,"Bread, Namak"
+2035,Doodh
+2036,Daal
+2037,"Aata 5 kg, Biscuit, Chai patti"
+2038,Biscuit
+2039,Bread
+2040,Chawal
+2041,Daal
+2042,Namak
+2043,"Chawal, Cooking oil 1 L, Daal"
+2044,"Biscuit, Bread, Chawal"
+2045,"Chai patti, Cheeni 1 kg"
+2046,Chawal
+2047,Chawal
+2048,"Chai patti, Cheeni 1 kg"
+2049,Chai patti
+2050,"Bread, Doodh, Namak"
+2051,Biscuit
+2052,"Bread, Daal"
+2053,"Biscuit, Bread, Namak"
+2054,"Bread, Namak"
+2055,"Chai patti, Daal, Namak"
+2056,"Bread, Doodh"
+2057,"Biscuit, Chawal, Cooking oil 1 L, Daal"
+2058,"Biscuit, Namak"
+2059,Aata 5 kg
+2060,"Cheeni 1 kg, Doodh"
+2061,"Aata 5 kg, Chawal, Daal, Namak"
+2062,Chai patti
+2063,"Biscuit, Cheeni 1 kg, Daal"
+2064,"Bread, Namak"
+2065,"Aata 5 kg, Chawal, Cooking oil 1 L, Daal"
+2066,"Cooking oil 1 L, Daal, Namak"
+2067,"Aata 5 kg, Chawal, Cheeni 1 kg, Cooking oil 1 L"
+2068,"Bread, Chawal, Doodh"
+2069,"Biscuit, Bread"
+2070,"Bread, Daal"
+2071,Chai patti
+2072,"Aata 5 kg, Bread"
+2073,"Bread, Chai patti, Cooking oil 1 L"
+2074,"Chawal, Daal, Namak"
+2075,"Chawal, Cooking oil 1 L, Daal"
+2076,"Chawal, Cooking oil 1 L, Daal"
+2077,Bread
+2078,"Biscuit, Bread, Cooking oil 1 L, Doodh"
+2079,Namak
+2080,"Chawal, Doodh, Namak"
+2081,"Biscuit, Chawal, Namak"
+2082,"Bread, Chai patti, Cheeni 1 kg, Doodh"
+2083,"Aata 5 kg, Biscuit"
+2084,"Cheeni 1 kg, Doodh"
+2085,"Bread, Doodh"
+2086,Chai patti
+2087,Chai patti
+2088,"Biscuit, Cooking oil 1 L"
+2089,"Aata 5 kg, Chai patti, Cooking oil 1 L"
+2090,Aata 5 kg
+2091,"Chai patti, Cheeni 1 kg"
+2092,Bread
+2093,Doodh
+2094,"Aata 5 kg, Bread, Chawal, Cooking oil 1 L"
+2095,"Chai patti, Chawal"
+2096,"Biscuit, Chai patti, Cheeni 1 kg"
+2097,"Chawal, Cooking oil 1 L"
+2098,"Chai patti, Chawal, Daal, Doodh"
+2099,Namak
+2100,"Chawal, Cheeni 1 kg"
+2101,"Bread, Doodh, Namak"
+2102,"Chawal, Doodh"
+2103,"Chai patti, Cheeni 1 kg, Cooking oil 1 L"
+2104,"Cooking oil 1 L, Doodh"
+2105,"Chawal, Daal, Namak"
+2106,"Chai patti, Chawal, Cheeni 1 kg"
+2107,"Chai patti, Cooking oil 1 L"
+2108,"Cooking oil 1 L, Daal, Namak"
+2109,"Bread, Doodh, Namak"
+2110,Doodh
+2111,"Bread, Doodh"
+2112,"Biscuit, Cooking oil 1 L"
+2113,Daal
+2114,"Bread, Chai patti, Namak"
+2115,"Chai patti, Doodh"
+2116,"Bread, Chawal"
+2117,"Aata 5 kg, Bread, Cooking oil 1 L, Doodh, Namak"
+2118,Daal
+2119,"Chai patti, Cheeni 1 kg"
+2120,Bread
+2121,"Chai patti, Cheeni 1 kg, Namak"
+2122,"Biscuit, Bread, Cooking oil 1 L, Doodh"
+2123,"Chawal, Cooking oil 1 L, Daal"
+2124,"Chawal, Cheeni 1 kg"
+2125,Biscuit
+2126,"Chai patti, Chawal, Daal"
+2127,Daal
+2128,Cooking oil 1 L
+2129,Namak
+2130,"Bread, Chawal, Daal"
+2131,"Aata 5 kg, Cheeni 1 kg, Cooking oil 1 L"
+2132,"Aata 5 kg, Cheeni 1 kg"
+2133,"Aata 5 kg, Bread, Cheeni 1 kg"
+2134,"Chawal, Cooking oil 1 L"
+2135,Chai patti
+2136,"Biscuit, Cooking oil 1 L"
+2137,"Chai patti, Cheeni 1 kg"
+2138,"Bread, Chawal, Daal"
+2139,"Chai patti, Cheeni 1 kg, Cooking oil 1 L, Namak"
+2140,"Chai patti, Cheeni 1 kg, Namak"
+2141,"Aata 5 kg, Biscuit, Chawal, Cooking oil 1 L"
+2142,"Chai patti, Chawal"
+2143,Namak
+2144,"Biscuit, Chai patti, Chawal, Daal"
+2145,"Bread, Chai patti, Cheeni 1 kg"
+2146,Cheeni 1 kg
+2147,"Aata 5 kg, Chawal, Cooking oil 1 L"
+2148,"Aata 5 kg, Chai patti, Chawal, Cooking oil 1 L"
+2149,"Biscuit, Chawal, Daal"
+2150,"Bread, Chai patti, Cheeni 1 kg, Cooking oil 1 L"
+2151,"Bread, Chai patti, Cooking oil 1 L"
+2152,"Chai patti, Cheeni 1 kg, Doodh"
+2153,Namak
+2154,Namak
+2155,"Aata 5 kg, Chawal, Cooking oil 1 L"
+2156,"Biscuit, Bread, Doodh, Namak"
+2157,"Bread, Doodh"
+2158,"Chai patti, Cheeni 1 kg, Namak"
+2159,Chai patti
+2160,Namak
+2161,Cooking oil 1 L
+2162,"Bread, Cooking oil 1 L, Namak"
+2163,Namak
+2164,Chai patti
+2165,"Chai patti, Cheeni 1 kg"
+2166,"Biscuit, Cheeni 1 kg"
+2167,"Aata 5 kg, Chai patti, Cooking oil 1 L"
+2168,Chawal
+2169,"Chai patti, Cheeni 1 kg, Namak"
+2170,Biscuit
+2171,"Bread, Chai patti, Cheeni 1 kg, Doodh"
+2172,"Aata 5 kg, Chawal"
+2173,Namak
+2174,"Biscuit, Bread, Chawal"
+2175,Chai patti
+2176,Bread
+2177,"Aata 5 kg, Chai patti, Cheeni 1 kg, Cooking oil 1 L"
+2178,"Bread, Chai patti, Cheeni 1 kg"
+2179,"Aata 5 kg, Chai patti, Cooking oil 1 L, Namak"
+2180,"Bread, Chai patti"
+2181,Bread
+2182,"Bread, Chai patti, Cheeni 1 kg, Doodh"
+2183,Chai patti
+2184,Doodh
+2185,Chawal
+2186,"Bread, Doodh"
+2187,"Biscuit, Bread, Chai patti, Doodh"
+2188,"Aata 5 kg, Cooking oil 1 L"
+2189,"Chai patti, Chawal, Cheeni 1 kg"
+2190,"Bread, Chawal, Cooking oil 1 L"
+2191,"Biscuit, Chawal, Namak"
+2192,Chawal
+2193,Bread
+2194,"Aata 5 kg, Bread, Chawal, Cooking oil 1 L, Doodh"
+2195,Cheeni 1 kg
+2196,Daal
+2197,"Chai patti, Cooking oil 1 L, Doodh"
+2198,"Chawal, Cooking oil 1 L"
+2199,"Bread, Chai patti, Chawal, Cheeni 1 kg, Daal, Doodh"
+2200,"Biscuit, Bread, Doodh"
+2201,"Aata 5 kg, Cooking oil 1 L, Doodh, Namak"
+2202,"Cooking oil 1 L, Daal"
+2203,Chawal
+2204,Doodh
+2205,"Aata 5 kg, Chai patti, Cheeni 1 kg, Cooking oil 1 L, Namak"
+2206,"Aata 5 kg, Chai patti, Cheeni 1 kg, Cooking oil 1 L, Namak"
+2207,"Chai patti, Chawal, Cheeni 1 kg, Cooking oil 1 L"
+2208,"Chai patti, Doodh"
+2209,"Bread, Chai patti, Cheeni 1 kg"
+2210,Namak
+2211,"Aata 5 kg, Chai patti, Cheeni 1 kg"
+2212,"Biscuit, Chai patti, Doodh"
+2213,"Chai patti, Cooking oil 1 L"
+2214,"Aata 5 kg, Biscuit"
+2215,Chai patti
+2216,"Aata 5 kg, Chawal, Cooking oil 1 L, Daal"
+2217,"Aata 5 kg, Cooking oil 1 L"
+2218,"Biscuit, Namak"
+2219,"Bread, Chawal, Daal, Doodh"
+2220,"Chai patti, Cheeni 1 kg, Cooking oil 1 L, Namak"
+2221,Chai patti
+2222,"Chai patti, Cheeni 1 kg"
+2223,"Cheeni 1 kg, Doodh"
+2224,Bread
+2225,Namak
+2226,"Bread, Doodh"
+2227,Bread
+2228,Biscuit
+2229,"Biscuit, Namak"
+2230,"Aata 5 kg, Cheeni 1 kg, Cooking oil 1 L, Namak"
+2231,"Aata 5 kg, Chai patti, Cheeni 1 kg"
+2232,Cheeni 1 kg
+2233,"Chai patti, Cheeni 1 kg"
+2234,Doodh
+2235,"Biscuit, Chai patti, Cheeni 1 kg, Namak"
+2236,"Chai patti, Cooking oil 1 L"
+2237,"Bread, Chai patti, Cheeni 1 kg"
+2238,"Aata 5 kg, Bread, Chai patti, Cheeni 1 kg, Cooking oil 1 L"
+2239,Biscuit
+2240,Bread
+2241,"Cooking oil 1 L, Namak"
+2242,"Biscuit, Chawal, Namak"
+2243,"Biscuit, Chai patti"
+2244,Namak
+2245,"Bread, Cooking oil 1 L, Daal, Doodh"
+2246,"Aata 5 kg, Chai patti, Cooking oil 1 L"
+2247,Daal
+2248,Bread
+2249,Chawal
+2250,"Bread, Chai patti, Doodh, Namak"
+2251,Daal
+2252,Cooking oil 1 L
+2253,"Daal, Namak"
+2254,"Bread, Chai patti, Doodh"
+2255,"Bread, Cooking oil 1 L"
+2256,"Chawal, Cooking oil 1 L, Daal, Namak"
+2257,"Bread, Chai patti, Cheeni 1 kg"
+2258,"Aata 5 kg, Cooking oil 1 L, Namak"
+2259,"Aata 5 kg, Cooking oil 1 L"
+2260,"Chai patti, Cooking oil 1 L"
+2261,"Biscuit, Chawal"
+2262,Namak
+2263,"Aata 5 kg, Biscuit"
+2264,"Biscuit, Bread, Chawal"
+2265,"Chawal, Cooking oil 1 L, Namak"
+2266,Chawal
+2267,"Bread, Chawal"
+2268,"Biscuit, Bread, Namak"
+2269,Cooking oil 1 L
+2270,"Biscuit, Bread, Cooking oil 1 L"
+2271,"Aata 5 kg, Bread, Chai patti, Cooking oil 1 L"
+2272,"Bread, Doodh"
+2273,Chawal
+2274,"Chawal, Doodh"
+2275,Chawal
+2276,"Biscuit, Cooking oil 1 L, Doodh"
+2277,"Bread, Doodh"
+2278,"Chai patti, Daal"
+2279,"Biscuit, Daal"
+2280,"Chai patti, Doodh"
+2281,"Aata 5 kg, Chai patti"
+2282,"Biscuit, Chai patti, Doodh"
+2283,"Aata 5 kg, Chawal"
+2284,"Chawal, Namak"
+2285,"Bread, Doodh"
+2286,Cooking oil 1 L
+2287,Chai patti
+2288,Chawal
+2289,"Chai patti, Namak"
+2290,"Chai patti, Cooking oil 1 L"
+2291,"Bread, Chai patti, Cheeni 1 kg"
+2292,"Cooking oil 1 L, Namak"
+2293,"Aata 5 kg, Chai patti, Cheeni 1 kg"
+2294,Bread
+2295,"Aata 5 kg, Chawal, Daal"
+2296,"Bread, Chai patti, Cheeni 1 kg, Doodh"
+2297,"Aata 5 kg, Bread, Cooking oil 1 L"
+2298,"Cooking oil 1 L, Daal"
+2299,"Bread, Chawal, Doodh, Namak"
+2300,"Chawal, Cooking oil 1 L, Namak"
+2301,"Biscuit, Chai patti, Cheeni 1 kg"
+2302,Daal
+2303,"Bread, Doodh"
+2304,"Bread, Doodh, Namak"
+2305,"Bread, Chawal, Cheeni 1 kg"
+2306,"Chai patti, Chawal, Namak"
+2307,"Chai patti, Cheeni 1 kg, Cooking oil 1 L, Doodh"
+2308,"Chawal, Namak"
+2309,"Bread, Chai patti, Chawal, Cheeni 1 kg, Daal"
+2310,Cheeni 1 kg
+2311,"Aata 5 kg, Cooking oil 1 L"
+2312,"Bread, Daal"
+2313,"Biscuit, Chawal, Daal"
+2314,"Bread, Cheeni 1 kg, Daal, Doodh"
+2315,Namak
+2316,"Bread, Chai patti"
+2317,"Chai patti, Cheeni 1 kg"
+2318,"Aata 5 kg, Cooking oil 1 L"
+2319,Cooking oil 1 L
+2320,"Bread, Chawal, Cheeni 1 kg"
+2321,"Chai patti, Cheeni 1 kg, Daal"
+2322,"Aata 5 kg, Chawal, Cooking oil 1 L, Daal"
+2323,Chai patti
+2324,Aata 5 kg
+2325,"Chawal, Cooking oil 1 L, Daal, Doodh"
+2326,"Biscuit, Chai patti, Cheeni 1 kg"
+2327,Biscuit
+2328,Bread
+2329,"Chai patti, Cheeni 1 kg"
+2330,"Chai patti, Cheeni 1 kg"
+2331,"Bread, Namak"
+2332,"Aata 5 kg, Biscuit, Chai patti, Cheeni 1 kg"
+2333,Cooking oil 1 L
+2334,"Cooking oil 1 L, Doodh, Namak"
+2335,"Aata 5 kg, Cooking oil 1 L, Daal, Doodh"
+2336,"Biscuit, Doodh, Namak"
+2337,"Chai patti, Chawal, Cheeni 1 kg"
+2338,"Chai patti, Cooking oil 1 L, Namak"
+2339,"Aata 5 kg, Cooking oil 1 L"
+2340,Chai patti
+2341,"Cooking oil 1 L, Namak"
+2342,"Biscuit, Cooking oil 1 L, Daal"
+2343,"Chawal, Daal, Doodh"
+2344,"Bread, Doodh"
+2345,"Biscuit, Bread, Daal"
+2346,"Aata 5 kg, Chawal, Cooking oil 1 L"
+2347,"Cheeni 1 kg, Cooking oil 1 L, Doodh"
+2348,"Biscuit, Daal, Doodh"
+2349,"Biscuit, Bread, Chawal, Doodh"
+2350,Bread
+2351,"Chai patti, Cheeni 1 kg, Namak"
+2352,"Chai patti, Namak"
+2353,Chai patti
+2354,"Chai patti, Chawal"
+2355,"Bread, Cheeni 1 kg"
+2356,"Aata 5 kg, Cooking oil 1 L, Doodh"
+2357,"Aata 5 kg, Bread, Chai patti, Cooking oil 1 L, Doodh"
+2358,"Bread, Chawal"
+2359,"Chai patti, Cheeni 1 kg"
+2360,"Chai patti, Cheeni 1 kg, Doodh"
+2361,"Bread, Chai patti"
+2362,"Biscuit, Daal"
+2363,"Bread, Cooking oil 1 L, Doodh"
+2364,"Biscuit, Chai patti"
+2365,Chawal
+2366,Bread
+2367,"Chai patti, Chawal, Cheeni 1 kg"
+2368,"Biscuit, Bread, Chawal, Daal, Doodh"
+2369,"Bread, Chai patti, Chawal"
+2370,"Daal, Namak"
+2371,Cooking oil 1 L
+2372,"Bread, Chai patti, Cooking oil 1 L"
+2373,"Bread, Chawal, Doodh"
+2374,"Bread, Chai patti, Chawal, Doodh"
+2375,"Chawal, Cooking oil 1 L, Namak"
+2376,Chai patti
+2377,"Bread, Chai patti, Chawal, Cheeni 1 kg, Daal"
+2378,"Chai patti, Cheeni 1 kg, Daal"
+2379,"Chai patti, Cheeni 1 kg"
+2380,Namak
+2381,"Chai patti, Cheeni 1 kg, Cooking oil 1 L"
+2382,Bread
+2383,Biscuit
+2384,"Bread, Chawal, Cooking oil 1 L"
+2385,"Aata 5 kg, Chawal"
+2386,"Aata 5 kg, Bread, Chawal, Cooking oil 1 L, Daal"
+2387,"Chawal, Cooking oil 1 L, Daal"
+2388,Daal
+2389,Chai patti
+2390,"Aata 5 kg, Cooking oil 1 L, Namak"
+2391,"Aata 5 kg, Cooking oil 1 L"
+2392,Chai patti
+2393,"Chawal, Namak"
+2394,Daal
+2395,"Chawal, Daal"
+2396,"Bread, Cooking oil 1 L"
+2397,"Biscuit, Bread, Chai patti, Cheeni 1 kg"
+2398,"Aata 5 kg, Cooking oil 1 L"
+2399,"Chai patti, Cheeni 1 kg"
+2400,Chawal
+2401,Cooking oil 1 L
+2402,"Chawal, Cooking oil 1 L"
+2403,"Chai patti, Chawal, Daal"
+2404,"Chai patti, Cheeni 1 kg"
+2405,Chawal
+2406,"Biscuit, Bread, Doodh"
+2407,"Chai patti, Cheeni 1 kg"
+2408,"Biscuit, Bread, Chai patti, Cheeni 1 kg"
+2409,"Bread, Chai patti, Chawal, Daal"
+2410,Chawal
+2411,"Aata 5 kg, Cooking oil 1 L, Namak"
+2412,"Bread, Chawal, Doodh"
+2413,"Chai patti, Cheeni 1 kg, Namak"
+2414,"Bread, Cooking oil 1 L, Namak"
+2415,Namak
+2416,"Aata 5 kg, Biscuit, Cooking oil 1 L"
+2417,Bread
+2418,Cooking oil 1 L
+2419,"Biscuit, Bread, Namak"
+2420,"Bread, Namak"
+2421,Cooking oil 1 L
+2422,Bread
+2423,"Bread, Daal, Doodh"
+2424,"Chai patti, Cheeni 1 kg"
+2425,Cooking oil 1 L
+2426,Aata 5 kg
+2427,"Bread, Daal, Doodh, Namak"
+2428,"Chai patti, Cooking oil 1 L"
+2429,Cooking oil 1 L
+2430,"Biscuit, Daal"
+2431,"Aata 5 kg, Biscuit, Chai patti, Cooking oil 1 L"
+2432,"Bread, Chai patti, Cheeni 1 kg, Namak"
+2433,Biscuit
+2434,"Biscuit, Bread, Chawal"
+2435,"Chai patti, Cheeni 1 kg, Doodh"
+2436,"Chai patti, Chawal"
+2437,"Biscuit, Chai patti"
+2438,Biscuit
+2439,"Biscuit, Cooking oil 1 L"
+2440,"Aata 5 kg, Cooking oil 1 L"
+2441,"Aata 5 kg, Bread, Cooking oil 1 L"
+2442,"Aata 5 kg, Chai patti, Chawal, Cheeni 1 kg, Cooking oil 1 L"
+2443,"Aata 5 kg, Chawal, Cooking oil 1 L, Doodh"
+2444,"Biscuit, Namak"
+2445,"Aata 5 kg, Biscuit, Cooking oil 1 L"
+2446,"Chawal, Daal"
+2447,"Chai patti, Cheeni 1 kg"
+2448,"Bread, Namak"
+2449,"Bread, Chawal, Cooking oil 1 L, Doodh"
+2450,Bread
+2451,"Bread, Chai patti, Namak"
+2452,Chai patti
+2453,Doodh
+2454,"Biscuit, Chai patti, Cheeni 1 kg"
+2455,Bread
+2456,Cooking oil 1 L
+2457,"Aata 5 kg, Chai patti, Chawal, Cheeni 1 kg, Daal"
+2458,Bread
+2459,Doodh
+2460,"Bread, Chai patti, Cheeni 1 kg, Namak"
+2461,"Chawal, Cheeni 1 kg, Daal"
+2462,"Aata 5 kg, Chawal, Namak"
+2463,"Bread, Cooking oil 1 L, Doodh"
+2464,"Chai patti, Chawal, Cheeni 1 kg, Daal, Doodh"
+2465,"Aata 5 kg, Biscuit, Cooking oil 1 L, Namak"
+2466,"Bread, Chawal, Cooking oil 1 L"
+2467,"Chawal, Doodh"
+2468,"Bread, Chawal, Cooking oil 1 L"
+2469,Daal
+2470,"Chawal, Cheeni 1 kg, Daal"
+2471,"Chawal, Daal"
+2472,"Aata 5 kg, Chawal, Cooking oil 1 L"
+2473,"Aata 5 kg, Cooking oil 1 L"
+2474,"Bread, Cooking oil 1 L, Doodh"
+2475,Biscuit
+2476,"Bread, Chai patti, Chawal"
+2477,Daal
+2478,Chawal
+2479,Biscuit
+2480,"Aata 5 kg, Cheeni 1 kg, Cooking oil 1 L"
+2481,"Aata 5 kg, Cooking oil 1 L, Doodh"
+2482,"Chawal, Cooking oil 1 L, Namak"
+2483,"Chawal, Cooking oil 1 L, Namak"
+2484,"Chai patti, Namak"
+2485,"Chai patti, Cheeni 1 kg, Daal"
+2486,Bread
+2487,Biscuit
+2488,Bread
+2489,"Chai patti, Chawal"
+2490,"Bread, Daal"
+2491,Cooking oil 1 L
+2492,"Aata 5 kg, Chai patti, Cooking oil 1 L"
+2493,"Biscuit, Chawal, Daal, Doodh"
+2494,"Chai patti, Chawal, Daal"
+2495,"Chai patti, Cheeni 1 kg, Namak"
+2496,"Biscuit, Daal"
+2497,Cooking oil 1 L
+2498,"Biscuit, Chai patti, Cheeni 1 kg, Namak"
+2499,Doodh
+2500,Cooking oil 1 L
+2501,"Chai patti, Chawal, Daal, Namak"
+2502,"Aata 5 kg, Chawal, Daal"
+2503,Cooking oil 1 L
+2504,Namak
+2505,"Bread, Chawal, Namak"
+2506,"Chai patti, Cheeni 1 kg"
+2507,"Biscuit, Chai patti, Cheeni 1 kg"
+2508,"Chawal, Daal"
+2509,"Bread, Cooking oil 1 L"
+2510,"Biscuit, Cheeni 1 kg"
+2511,"Biscuit, Namak"
+2512,"Bread, Chai patti, Cooking oil 1 L"
+2513,Cooking oil 1 L
+2514,Doodh
+2515,"Chai patti, Chawal, Cheeni 1 kg, Namak"
+2516,"Chai patti, Cooking oil 1 L"
+2517,"Chai patti, Cooking oil 1 L"
+2518,"Cooking oil 1 L, Doodh, Namak"
+2519,Chai patti
+2520,"Aata 5 kg, Cheeni 1 kg"
+2521,Bread
+2522,Bread
+2523,"Aata 5 kg, Biscuit"
+2524,"Bread, Doodh"
+2525,"Bread, Chai patti, Cheeni 1 kg"
+2526,"Chai patti, Cooking oil 1 L, Namak"
+2527,"Chai patti, Namak"
+2528,"Bread, Doodh"
+2529,"Bread, Chai patti"
+2530,"Aata 5 kg, Biscuit, Cooking oil 1 L"
+2531,"Chawal, Daal"
+2532,"Bread, Doodh"
+2533,"Aata 5 kg, Namak"
+2534,"Chai patti, Doodh"
+2535,Namak
+2536,"Chawal, Namak"
+2537,"Chawal, Cooking oil 1 L, Daal"
+2538,Chai patti
+2539,"Aata 5 kg, Bread, Doodh"
+2540,"Bread, Chai patti, Cheeni 1 kg, Cooking oil 1 L, Doodh"
+2541,"Bread, Chai patti, Chawal, Cheeni 1 kg"
+2542,"Chai patti, Chawal, Cheeni 1 kg, Doodh"
+2543,Bread
+2544,"Biscuit, Chai patti"
+2545,"Chawal, Cooking oil 1 L"
+2546,Cooking oil 1 L
+2547,"Cooking oil 1 L, Daal, Namak"
+2548,"Bread, Chai patti, Daal, Doodh"
+2549,"Chawal, Doodh"
+2550,"Aata 5 kg, Bread, Chawal, Cooking oil 1 L, Doodh"
+2551,"Biscuit, Cooking oil 1 L"
+2552,"Biscuit, Bread, Chai patti, Cheeni 1 kg"
+2553,"Biscuit, Bread, Doodh"
+2554,"Biscuit, Bread"
+2555,Chawal
+2556,"Chawal, Cheeni 1 kg"
+2557,Bread
+2558,"Bread, Daal"
+2559,Cooking oil 1 L
+2560,Chawal
+2561,Biscuit
+2562,"Aata 5 kg, Biscuit, Namak"
+2563,"Aata 5 kg, Chai patti, Chawal"
+2564,"Aata 5 kg, Chai patti"
+2565,Biscuit
+2566,Aata 5 kg
+2567,"Aata 5 kg, Chai patti, Cooking oil 1 L"
+2568,Cooking oil 1 L
+2569,Cooking oil 1 L
+2570,Chawal
+2571,"Chawal, Daal"
+2572,"Chai patti, Cheeni 1 kg"
+2573,"Biscuit, Chawal, Namak"
+2574,"Doodh, Namak"
+2575,"Bread, Doodh"
+2576,"Bread, Cooking oil 1 L, Doodh"
+2577,"Aata 5 kg, Biscuit"
+2578,Aata 5 kg
+2579,Biscuit
+2580,"Aata 5 kg, Chai patti"
+2581,"Bread, Chai patti, Cheeni 1 kg, Cooking oil 1 L"
+2582,"Biscuit, Namak"
+2583,"Biscuit, Bread, Cooking oil 1 L"
+2584,"Bread, Chai patti, Daal"
+2585,"Chawal, Cooking oil 1 L, Daal, Namak"
+2586,"Chawal, Cooking oil 1 L, Namak"
+2587,Chai patti
+2588,"Bread, Doodh"
+2589,Cooking oil 1 L
+2590,"Aata 5 kg, Chai patti, Chawal, Cooking oil 1 L, Daal"
+2591,"Biscuit, Chai patti, Chawal"
+2592,"Bread, Doodh"
+2593,"Bread, Chawal"
+2594,"Biscuit, Chawal"
+2595,"Cooking oil 1 L, Namak"
+2596,"Biscuit, Chawal"
+2597,Doodh
+2598,"Aata 5 kg, Cheeni 1 kg, Cooking oil 1 L, Daal"
+2599,"Aata 5 kg, Biscuit, Cooking oil 1 L"
+2600,"Chawal, Cooking oil 1 L, Daal"
+2601,Aata 5 kg
+2602,"Bread, Cheeni 1 kg, Cooking oil 1 L"
+2603,"Aata 5 kg, Chai patti, Cheeni 1 kg, Cooking oil 1 L"
+2604,Daal
+2605,"Biscuit, Bread, Doodh, Namak"
+2606,"Biscuit, Chai patti, Chawal"
+2607,Bread
+2608,"Biscuit, Cooking oil 1 L"
+2609,"Chai patti, Chawal, Daal"
+2610,"Biscuit, Chai patti, Daal"
+2611,"Biscuit, Chawal"
+2612,Cooking oil 1 L
+2613,"Bread, Chai patti, Namak"
+2614,Namak
+2615,"Aata 5 kg, Chai patti, Chawal, Daal"
+2616,"Bread, Namak"
+2617,Aata 5 kg
+2618,Namak
+2619,"Bread, Cooking oil 1 L, Namak"
+2620,Cheeni 1 kg
+2621,"Bread, Chai patti, Namak"
+2622,"Chai patti, Doodh"
+2623,Bread
+2624,"Chai patti, Namak"
+2625,Biscuit
+2626,"Aata 5 kg, Cooking oil 1 L"
+2627,"Chai patti, Cheeni 1 kg"
+2628,"Biscuit, Bread"
+2629,"Aata 5 kg, Bread, Cooking oil 1 L"
+2630,"Bread, Doodh"
+2631,"Chai patti, Cheeni 1 kg"
+2632,"Chawal, Daal"
+2633,"Chai patti, Chawal, Daal"
+2634,"Chai patti, Chawal, Cooking oil 1 L"
+2635,"Bread, Chawal, Doodh"
+2636,"Aata 5 kg, Bread, Chai patti, Cheeni 1 kg, Cooking oil 1 L"
+2637,"Chai patti, Cheeni 1 kg"
+2638,"Daal, Namak"
+2639,"Biscuit, Bread, Chawal"
+2640,Doodh
+2641,"Aata 5 kg, Chawal"
+2642,"Aata 5 kg, Chawal, Cooking oil 1 L"
+2643,"Biscuit, Chai patti, Chawal"
+2644,"Aata 5 kg, Chawal, Cooking oil 1 L, Doodh"
+2645,Cooking oil 1 L
+2646,"Chai patti, Cheeni 1 kg"
+2647,"Aata 5 kg, Bread, Cooking oil 1 L"
+2648,"Bread, Chawal, Daal"
+2649,"Chai patti, Doodh"
+2650,"Aata 5 kg, Chai patti, Cheeni 1 kg, Cooking oil 1 L"
+2651,Doodh
+2652,"Biscuit, Chawal, Daal, Namak"
+2653,"Chai patti, Namak"
+2654,"Aata 5 kg, Bread, Cooking oil 1 L, Doodh"
+2655,"Biscuit, Chai patti, Cheeni 1 kg, Namak"
+2656,"Chai patti, Namak"
+2657,Chawal
+2658,"Chai patti, Cheeni 1 kg, Cooking oil 1 L"
+2659,"Biscuit, Chai patti"
+2660,"Bread, Chai patti, Cheeni 1 kg"
+2661,"Bread, Doodh"
+2662,Chawal
+2663,"Chai patti, Chawal, Daal"
+2664,Cooking oil 1 L
+2665,"Biscuit, Chawal, Namak"
+2666,"Chai patti, Cooking oil 1 L, Namak"
+2667,"Biscuit, Bread"
+2668,"Bread, Cheeni 1 kg"
+2669,"Biscuit, Chawal"
+2670,"Chai patti, Cooking oil 1 L, Daal"
+2671,"Biscuit, Bread, Cooking oil 1 L"
+2672,"Aata 5 kg, Cooking oil 1 L"
+2673,Aata 5 kg
+2674,"Chawal, Cooking oil 1 L, Doodh"
+2675,"Bread, Chai patti, Chawal, Cheeni 1 kg, Daal"
+2676,"Cooking oil 1 L, Namak"
+2677,"Chai patti, Cheeni 1 kg, Daal"
+2678,Cooking oil 1 L
+2679,"Biscuit, Chai patti"
+2680,"Bread, Namak"
+2681,"Aata 5 kg, Bread, Cooking oil 1 L"
+2682,"Bread, Doodh"
+2683,"Aata 5 kg, Doodh"
+2684,"Bread, Chai patti, Cheeni 1 kg, Doodh"
+2685,"Biscuit, Chai patti"
+2686,Biscuit
+2687,"Bread, Doodh, Namak"
+2688,Namak
+2689,"Bread, Cooking oil 1 L, Namak"
+2690,"Aata 5 kg, Cooking oil 1 L"
+2691,"Chawal, Cooking oil 1 L, Daal"
+2692,"Aata 5 kg, Chawal, Cooking oil 1 L"
+2693,"Aata 5 kg, Chai patti, Cheeni 1 kg, Cooking oil 1 L"
+2694,"Aata 5 kg, Chawal, Cooking oil 1 L"
+2695,"Biscuit, Chawal, Daal"
+2696,"Aata 5 kg, Bread, Chai patti, Cheeni 1 kg, Cooking oil 1 L"
+2697,Doodh
+2698,"Bread, Chawal, Daal, Namak"
+2699,"Bread, Chai patti, Cheeni 1 kg"
+2700,"Biscuit, Chawal, Cooking oil 1 L"
+2701,Chai patti
+2702,Doodh
+2703,"Bread, Doodh"
+2704,"Aata 5 kg, Biscuit, Cooking oil 1 L"
+2705,"Chai patti, Cheeni 1 kg"
+2706,"Bread, Chai patti, Cheeni 1 kg, Doodh, Namak"
+2707,"Chawal, Daal, Namak"
+2708,"Daal, Doodh"
+2709,"Bread, Doodh"
+2710,"Aata 5 kg, Cooking oil 1 L"
+2711,"Chawal, Cheeni 1 kg, Namak"
+2712,"Chai patti, Namak"
+2713,Biscuit
+2714,"Chai patti, Cheeni 1 kg, Doodh"
+2715,"Chawal, Daal, Namak"
+2716,"Biscuit, Bread, Chai patti, Doodh"
+2717,"Bread, Chawal, Cooking oil 1 L, Daal"
+2718,"Chawal, Namak"
+2719,"Aata 5 kg, Cooking oil 1 L"
+2720,"Biscuit, Namak"
+2721,Namak
+2722,Daal
+2723,"Bread, Cooking oil 1 L, Doodh"
+2724,"Cheeni 1 kg, Cooking oil 1 L"
+2725,Cooking oil 1 L
+2726,"Aata 5 kg, Cooking oil 1 L"
+2727,"Chai patti, Cheeni 1 kg, Daal"
+2728,Chawal
+2729,"Chawal, Daal"
+2730,Aata 5 kg
+2731,"Cooking oil 1 L, Doodh"
+2732,"Aata 5 kg, Bread, Chawal, Cooking oil 1 L, Daal"
+2733,"Bread, Cheeni 1 kg, Namak"
+2734,"Bread, Cheeni 1 kg, Namak"
+2735,"Biscuit, Chawal, Cooking oil 1 L"
+2736,"Aata 5 kg, Chai patti, Chawal, Cheeni 1 kg, Cooking oil 1 L, Daal"
+2737,"Bread, Chai patti, Chawal, Cheeni 1 kg"
+2738,"Bread, Doodh"
+2739,"Biscuit, Bread"
+2740,"Cooking oil 1 L, Daal, Namak"
+2741,"Aata 5 kg, Bread, Cheeni 1 kg, Doodh"
+2742,"Aata 5 kg, Chawal"
+2743,"Biscuit, Cooking oil 1 L, Daal"
+2744,"Aata 5 kg, Bread, Cooking oil 1 L, Daal"
+2745,Chai patti
+2746,"Aata 5 kg, Chawal, Cooking oil 1 L"
+2747,Doodh
+2748,Biscuit
+2749,"Bread, Namak"
+2750,"Cooking oil 1 L, Daal"
+2751,"Chai patti, Chawal, Cheeni 1 kg, Daal, Namak"
+2752,"Bread, Chai patti, Cheeni 1 kg"
+2753,"Biscuit, Bread"
+2754,"Biscuit, Bread, Doodh"
+2755,"Biscuit, Chai patti, Chawal, Daal"
+2756,Cooking oil 1 L
+2757,"Aata 5 kg, Chawal, Cooking oil 1 L, Daal, Namak"
+2758,"Aata 5 kg, Cooking oil 1 L"
+2759,Aata 5 kg
+2760,"Biscuit, Bread, Doodh"
+2761,Cooking oil 1 L
+2762,Namak
+2763,"Aata 5 kg, Biscuit, Chawal, Daal"
+2764,"Bread, Chawal"
+2765,"Bread, Chai patti, Namak"
+2766,"Aata 5 kg, Bread, Chai patti, Cooking oil 1 L"
+2767,Bread
+2768,"Chai patti, Cheeni 1 kg, Doodh"
+2769,"Aata 5 kg, Cooking oil 1 L"
+2770,"Aata 5 kg, Cooking oil 1 L"
+2771,"Bread, Cooking oil 1 L, Namak"
+2772,Chawal
+2773,"Aata 5 kg, Chai patti, Cheeni 1 kg, Cooking oil 1 L"
+2774,"Biscuit, Chawal"
+2775,Biscuit
+2776,"Biscuit, Chawal"
+2777,Biscuit
+2778,"Chai patti, Cooking oil 1 L"
+2779,Bread
+2780,"Cooking oil 1 L, Namak"
+2781,"Chawal, Daal, Doodh"
+2782,"Bread, Chai patti, Cooking oil 1 L"
+2783,"Bread, Chai patti, Cheeni 1 kg, Cooking oil 1 L"
+2784,"Bread, Chawal, Daal, Doodh"
+2785,"Chai patti, Cooking oil 1 L"
+2786,Chawal
+2787,Doodh
+2788,"Bread, Chai patti, Doodh"
+2789,"Cooking oil 1 L, Daal, Namak"
+2790,Cooking oil 1 L
+2791,"Aata 5 kg, Chai patti, Chawal"
+2792,Doodh
+2793,Bread
+2794,"Bread, Doodh"
+2795,"Chawal, Namak"
+2796,"Bread, Cheeni 1 kg, Doodh"
+2797,Biscuit
+2798,"Chai patti, Chawal, Cheeni 1 kg"
+2799,"Bread, Doodh, Namak"
+2800,Cooking oil 1 L
+2801,"Bread, Cooking oil 1 L"
+2802,"Biscuit, Bread, Chawal, Daal"
+2803,"Bread, Cooking oil 1 L, Doodh"
+2804,"Bread, Chai patti, Chawal, Daal"
+2805,Biscuit
+2806,"Bread, Daal"
+2807,"Aata 5 kg, Cooking oil 1 L"
+2808,Chawal
+2809,"Bread, Daal"
+2810,"Chawal, Doodh"
+2811,"Bread, Chai patti, Cheeni 1 kg, Doodh, Namak"
+2812,Chawal
+2813,Cooking oil 1 L
+2814,"Chai patti, Chawal, Cooking oil 1 L, Daal"
+2815,"Chai patti, Daal, Doodh"
+2816,"Aata 5 kg, Chai patti, Chawal, Cheeni 1 kg"
+2817,"Bread, Chai patti, Cheeni 1 kg, Doodh"
+2818,"Biscuit, Chai patti, Cheeni 1 kg, Namak"
+2819,"Aata 5 kg, Biscuit"
+2820,Chawal
+2821,Biscuit
+2822,"Chai patti, Namak"
+2823,"Chai patti, Cheeni 1 kg"
+2824,"Chai patti, Cheeni 1 kg"
+2825,"Biscuit, Bread, Doodh"
+2826,Cooking oil 1 L
+2827,"Aata 5 kg, Cooking oil 1 L, Namak"
+2828,"Bread, Chawal, Daal"
+2829,"Bread, Chawal, Namak"
+2830,"Aata 5 kg, Biscuit, Chawal"
+2831,"Bread, Chai patti"
+2832,"Chawal, Cheeni 1 kg, Cooking oil 1 L, Daal"
+2833,"Biscuit, Bread, Namak"
+2834,"Chawal, Daal, Namak"
+2835,Aata 5 kg
+2836,"Bread, Chawal, Namak"
+2837,Namak
+2838,Chai patti
+2839,Chai patti
+2840,"Bread, Chai patti, Cheeni 1 kg"
+2841,Cooking oil 1 L
+2842,"Chai patti, Chawal, Cheeni 1 kg"
+2843,"Bread, Doodh"
+2844,Doodh
+2845,"Bread, Chai patti, Daal"
+2846,"Chai patti, Cooking oil 1 L"
+2847,"Aata 5 kg, Chawal, Cheeni 1 kg"
+2848,"Aata 5 kg, Doodh, Namak"
+2849,"Aata 5 kg, Bread, Cooking oil 1 L"
+2850,Biscuit
+2851,"Biscuit, Chai patti, Doodh"
+2852,"Biscuit, Chai patti"
+2853,"Aata 5 kg, Cooking oil 1 L, Namak"
+2854,"Cooking oil 1 L, Doodh"
+2855,"Chawal, Cheeni 1 kg, Doodh"
+2856,"Bread, Namak"
+2857,"Bread, Chai patti, Namak"
+2858,"Chawal, Daal, Namak"
+2859,"Biscuit, Chawal, Cooking oil 1 L"
+2860,"Chai patti, Chawal"
+2861,"Bread, Chai patti, Chawal, Cheeni 1 kg, Doodh"
+2862,"Aata 5 kg, Chai patti, Cooking oil 1 L"
+2863,"Biscuit, Namak"
+2864,Namak
+2865,"Bread, Cheeni 1 kg, Doodh"
+2866,Namak
+2867,"Chai patti, Chawal"
+2868,Biscuit
+2869,"Chai patti, Chawal, Cheeni 1 kg, Daal"
+2870,"Cooking oil 1 L, Doodh"
+2871,Bread
+2872,"Chawal, Cooking oil 1 L, Daal"
+2873,Biscuit
+2874,"Aata 5 kg, Cooking oil 1 L"
+2875,"Biscuit, Bread, Daal"
+2876,"Aata 5 kg, Chai patti, Cheeni 1 kg, Cooking oil 1 L"
+2877,"Chai patti, Chawal, Cheeni 1 kg"
+2878,"Aata 5 kg, Cooking oil 1 L"
+2879,Namak
+2880,"Chai patti, Cheeni 1 kg"
+2881,"Biscuit, Bread, Namak"
+2882,"Biscuit, Cooking oil 1 L, Doodh"
+2883,"Bread, Chawal, Namak"
+2884,"Biscuit, Cooking oil 1 L, Daal"
+2885,"Doodh, Namak"
+2886,"Chawal, Daal"
+2887,Cooking oil 1 L
+2888,"Aata 5 kg, Chawal, Cooking oil 1 L, Daal"
+2889,"Bread, Namak"
+2890,Biscuit
+2891,"Aata 5 kg, Cooking oil 1 L"
+2892,"Aata 5 kg, Bread, Chai patti, Cooking oil 1 L"
+2893,"Bread, Chawal, Cheeni 1 kg, Doodh"
+2894,"Aata 5 kg, Chai patti, Cheeni 1 kg, Doodh"
+2895,Chai patti
+2896,"Aata 5 kg, Bread, Cooking oil 1 L, Doodh"
+2897,Doodh
+2898,"Biscuit, Chai patti, Cheeni 1 kg"
+2899,"Aata 5 kg, Biscuit, Bread, Cooking oil 1 L"
+2900,"Aata 5 kg, Chai patti, Chawal"
+2901,"Chawal, Cheeni 1 kg"
+2902,Daal
+2903,"Daal, Doodh"
+2904,"Biscuit, Chai patti, Chawal, Daal"
+2905,Bread
+2906,"Bread, Daal"
+2907,"Chai patti, Chawal, Cooking oil 1 L"
+2908,Bread
+2909,"Bread, Chawal"
+2910,"Chawal, Daal"
+2911,"Biscuit, Cooking oil 1 L, Namak"
+2912,Namak
+2913,"Aata 5 kg, Bread, Chai patti, Cheeni 1 kg, Doodh"
+2914,"Bread, Doodh"
+2915,"Daal, Doodh"
+2916,"Biscuit, Bread, Doodh, Namak"
+2917,"Aata 5 kg, Doodh"
+2918,Daal
+2919,Namak
+2920,"Chai patti, Chawal"
+2921,Bread
+2922,"Biscuit, Bread, Cooking oil 1 L"
+2923,"Bread, Doodh"
+2924,"Chawal, Daal"
+2925,"Bread, Chai patti, Namak"
+2926,"Biscuit, Bread, Cooking oil 1 L, Doodh"
+2927,"Biscuit, Chawal, Daal"
+2928,Bread
+2929,"Bread, Chawal, Doodh, Namak"
+2930,"Bread, Chai patti"
+2931,"Aata 5 kg, Daal, Doodh"
+2932,Chai patti
+2933,"Biscuit, Namak"
+2934,Cooking oil 1 L
+2935,"Aata 5 kg, Bread, Cooking oil 1 L, Daal, Doodh"
+2936,"Bread, Chawal, Cooking oil 1 L, Daal, Doodh"
+2937,"Bread, Chawal, Daal, Doodh"
+2938,"Chawal, Cooking oil 1 L, Daal"
+2939,"Chai patti, Cooking oil 1 L, Daal"
+2940,"Chawal, Doodh, Namak"
+2941,"Bread, Doodh"
+2942,"Biscuit, Chai patti, Cooking oil 1 L"
+2943,"Chai patti, Cooking oil 1 L"
+2944,"Chai patti, Daal"
+2945,"Chai patti, Chawal, Cheeni 1 kg"
+2946,"Chawal, Daal"
+2947,Biscuit
+2948,Biscuit
+2949,Bread
+2950,Biscuit
+2951,"Aata 5 kg, Chai patti, Cooking oil 1 L"
+2952,"Bread, Chai patti, Cheeni 1 kg"
+2953,Chai patti
+2954,"Biscuit, Cooking oil 1 L, Namak"
+2955,"Aata 5 kg, Chai patti, Chawal"
+2956,Cooking oil 1 L
+2957,"Bread, Cheeni 1 kg"
+2958,"Biscuit, Namak"
+2959,"Chawal, Daal, Namak"
+2960,"Daal, Namak"
+2961,"Bread, Chai patti"
+2962,"Bread, Cooking oil 1 L, Doodh, Namak"
+2963,"Biscuit, Cooking oil 1 L, Daal"
+2964,Cooking oil 1 L
+2965,"Bread, Chai patti"
+2966,"Chai patti, Cheeni 1 kg, Daal"
+2967,Bread
+2968,"Chai patti, Chawal, Namak"
+2969,"Aata 5 kg, Cooking oil 1 L"
+2970,"Chawal, Daal"
+2971,"Bread, Doodh"
+2972,Bread
+2973,"Bread, Chai patti, Cooking oil 1 L"
+2974,"Aata 5 kg, Chawal, Cooking oil 1 L"
+2975,"Aata 5 kg, Cooking oil 1 L, Daal"
+2976,"Bread, Chawal, Doodh"
+2977,"Aata 5 kg, Chai patti, Cooking oil 1 L"
+2978,"Aata 5 kg, Bread, Cooking oil 1 L, Daal, Doodh"
+2979,"Biscuit, Chawal"
+2980,"Biscuit, Chai patti, Cheeni 1 kg, Cooking oil 1 L"
+2981,Chai patti
+2982,"Chawal, Daal"
+2983,"Aata 5 kg, Bread, Chai patti, Doodh"
+2984,Aata 5 kg
+2985,"Chai patti, Doodh"
+2986,"Aata 5 kg, Bread, Doodh, Namak"
+2987,"Chai patti, Cheeni 1 kg"
+2988,"Bread, Chawal, Namak"
+2989,"Aata 5 kg, Chai patti, Cooking oil 1 L"
+2990,"Bread, Chai patti, Cheeni 1 kg, Namak"
+2991,"Aata 5 kg, Biscuit, Chawal"
+2992,"Chai patti, Chawal, Namak"
+2993,"Biscuit, Bread"
+2994,"Aata 5 kg, Cooking oil 1 L"
+2995,"Bread, Doodh"
+2996,Daal
+2997,Chawal
+2998,Namak
+2999,"Biscuit, Bread"

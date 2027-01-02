@@ -158,3 +158,12 @@ def test_choose_plan_free_only(c, auth):
     plans = c.get("/plans", headers=auth).json()["plans"]
     assert [plans[k]["price"] for k in ("starter", "standard", "pro", "business")] == [0, 2500, 3500, 6000]
     assert plans["business"]["shops"] == 10 and plans["starter"]["available"] and not plans["pro"]["available"]
+
+
+def test_customer_ledger_lists_entries_with_time(c, auth):
+    r = c.post("/tools/run", headers=auth, json={"tool": "manage_credit", "args": {
+        "action": "add_customer", "customer_name": "Ledger Test", "phone": "0300-5550001", "credit_limit": 5000}})
+    assert r.status_code == 200, r.text
+    code = next(x["code"] for x in c.get("/customers", headers=auth).json() if x["name"] == "Ledger Test")
+    assert c.get(f"/customers/{code}/ledger", headers=auth).json() == []
+    assert c.get("/customers/C999999/ledger", headers=auth).status_code == 404

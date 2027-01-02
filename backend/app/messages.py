@@ -131,6 +131,7 @@ PATTERNS: list[tuple] = [
     (r"Credit limit Rs\. (?P<g1>.+) paar ho rahi hai \(baqi (?P<g2>.+) \+ naya (?P<g3>.+)\)\. Confirm karna ho to allow_over_limit chunein\.",
      "This goes over the credit limit of Rs. {g1} (balance {g2} + new {g3}). To confirm anyway, choose allow over limit.",
      "یہ ادھار کی حد Rs. {g1} سے بڑھ رہا ہے (باقی {g2} + نیا {g3})۔ پھر بھی تصدیق کرنی ہو تو حد سے زیادہ کی اجازت منتخب کریں۔", None),
+    (r"Yeh number (?P<g1>.+) ke naam par pehle se register hai\.", "This number is already registered under {g1}.", "یہ نمبر {g1} کے نام پر پہلے سے رجسٹر ہے۔", None),
     (r"(?P<g1>.+) pehle se register hai\.", "{g1} is already registered.", "{g1} پہلے سے رجسٹر ہے۔", None),
     (r"(?P<g1>.+) register nahi hai\.", "{g1} is not registered.", "{g1} رجسٹر نہیں ہے۔", None),
     (r"(?P<g1>.+) ka baqi sirf Rs\. (?P<g2>.+) hai\.", "{g1} owes only Rs. {g2}.", "{g1} کا باقی صرف Rs. {g2} ہے۔", None),

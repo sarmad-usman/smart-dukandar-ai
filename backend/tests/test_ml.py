@@ -128,3 +128,22 @@ def test_risk_model_predicts_sensible_classes():
     bad = pd.DataFrame([[4200, 3000, 1.4, 80, 0.1, 1, 4]], columns=b["features"])
     assert b["classes"][int(b["model"].predict(good)[0])] == "Safe"
     assert b["classes"][int(b["model"].predict(bad)[0])] == "High"
+
+
+def test_fresh_udhaar_is_not_high_risk(conn):
+    """Limit 5,000, Rs 620 udhaar taken today, nothing repaid yet: Safe, and no scary reasons."""
+    dispatch(conn, 1, "record_sale", {"kind": "credit", "customer_name": "Ali", "confirmed": True,
+                                      "items": [{"name": "Cheeni 1 kg", "qty": 4}]},
+             datetime.combine(TODAY, datetime.min.time()).replace(hour=11))
+    r = next(x for x in insights.customer_risk(conn, 1, TODAY) if x["name"] == "Ali")
+    f = r["features"]
+    assert f["balance"] == 620 and f["days_since_payment"] == 0 and f["repay_ratio"] == 1.0
+    assert r["risk"] == "Safe" and r["reasons"] == ["Hisab theek chal raha hai"]
+
+
+def test_old_unpaid_udhaar_still_counts(conn):
+    old = datetime.combine(TODAY - timedelta(days=50), datetime.min.time()).replace(hour=11)
+    dispatch(conn, 1, "record_sale", {"kind": "credit", "customer_name": "Bilal", "confirmed": True,
+                                      "items": [{"name": "Cheeni 1 kg", "qty": 20}]}, old)
+    f = next(x for x in insights.customer_risk(conn, 1, TODAY) if x["name"] == "Bilal")["features"]
+    assert f["days_since_payment"] == 50 and f["repay_ratio"] == 0.0 and f["late_events"] == 1
