@@ -167,3 +167,14 @@ def test_customer_ledger_lists_entries_with_time(c, auth):
     code = next(x["code"] for x in c.get("/customers", headers=auth).json() if x["name"] == "Ledger Test")
     assert c.get(f"/customers/{code}/ledger", headers=auth).json() == []
     assert c.get("/customers/C999999/ledger", headers=auth).status_code == 404
+
+
+def test_stock_purchase_shows_in_goods_bought(c, auth):
+    r = c.post("/tools/run", headers=auth, json={"tool": "update_inventory", "args": {
+        "name": "Buy Test Rice", "sale_price": 200, "unit_cost": 150, "add_stock": 1}})
+    assert r.status_code == 200, r.text
+    item = next(x for x in c.get("/inventory", headers=auth).json() if x["name"] == "Buy Test Rice")
+    r = c.post(f"/stock/{item['id']}/restock", headers=auth, json={"qty": 10, "pay": "cash", "supplier": "Haji Traders"})
+    assert r.status_code == 200, r.text
+    rows = c.get("/expenses/purchases", headers=auth).json()
+    assert any("Buy Test Rice" in x["what"] and x["amount"] == 1500 for x in rows)

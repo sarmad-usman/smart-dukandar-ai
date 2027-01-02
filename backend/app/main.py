@@ -954,6 +954,28 @@ def expenses_list(limit: int = Query(default=100, ge=1, le=500), shop=Depends(cu
     return [dict(r) for r in rows]
 
 
+@app.get("/expenses/purchases")
+def expense_purchases(limit: int = Query(default=100, ge=1, le=500), shop=Depends(current_shop), conn=Depends(get_conn)):
+    """Goods bought for the shop (re-orders and supplier bills): what, how much, when. Shown next to the expenses.
+    It is not added to the expense total, because the cost of goods is already taken off when they are sold."""
+    out = []
+    for r in conn.execute("SELECT id, amount, note, created_at FROM cash_moves WHERE shop_id = ? AND kind = 'purchase' "
+                          "ORDER BY created_at DESC, id DESC LIMIT ?", (shop["id"], limit)):
+        out.append({"id": f"c{r['id']}", "amount": r["amount"], "what": r["note"], "supplier": "", "paid": r["amount"],
+                    "created_at": r["created_at"]})
+    for r in conn.execute("SELECT id, supplier, amount, lines, created_at FROM supplier_ledger WHERE shop_id = ? AND kind = 'bill' "
+                          "ORDER BY created_at DESC, id DESC LIMIT ?", (shop["id"], limit)):
+        try:
+            items = _json.loads(r["lines"]) if r["lines"] else []
+        except ValueError:
+            items = []
+        what = ", ".join(f"{x.get('item', '')} x {x.get('qty', '')}" for x in items)
+        out.append({"id": f"s{r['id']}", "amount": r["amount"], "what": what, "supplier": r["supplier"], "paid": None,
+                    "created_at": r["created_at"]})
+    out.sort(key=lambda x: x["created_at"], reverse=True)
+    return out[:limit]
+
+
 class ExpensePatch(BaseModel):
     monthly: Optional[bool] = None
     category: Optional[str] = Field(default=None, max_length=40)
